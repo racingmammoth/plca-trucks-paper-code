@@ -1,0 +1,101 @@
+% Requires: \usepackage{booktabs}
+% Requires: \usepackage{siunitx}
+\begin{table*}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\sisetup{detect-all,group-digits=false}
+\caption{Life-cycle stage contributions by EF v3.1 impact category. Values are per tonne-kilometre (tkm).}\label{tab:si_lifecycle_stages}
+\begin{tabular}{lllrrrrrr}\toprule
+Impact category & Unit & Truck & El. supply & Exhaust & Fuel prod. & Infra. and Maint. & Non-exh. & Veh. \\
+\midrule
+Acidification & mol H$^+$ eq & EV360 & \num{0.0849} & -- & -- & \num{1.107e-04} & \num{4.671e-08} & \num{1.696e-04} \\
+ &  & EV850 & \num{0.103} & -- & -- & \num{1.222e-04} & \num{5.424e-08} & \num{3.469e-04} \\
+ &  & ICE & -- & \num{0.00698} & \num{0.0366} & \num{1.066e-04} & \num{4.440e-08} & \num{8.346e-05} \\
+\midrule
+Climate change & kg CO$_2$ eq & EV360 & \num{30} & -- & -- & \num{0.0393} & -- & \num{0.0339} \\
+ &  & EV850 & \num{36.3} & -- & -- & \num{0.0434} & -- & \num{0.0687} \\
+ &  & ICE & -- & \num{39.9} & \num{15.1} & \num{0.0378} & -- & \num{0.016} \\
+\midrule
+Eutrophication, freshwater & kg P eq & EV360 & \num{0.00775} & -- & -- & \num{4.688e-06} & -- & \num{1.176e-05} \\
+ &  & EV850 & \num{0.00939} & -- & -- & \num{5.196e-06} & -- & \num{2.170e-05} \\
+ &  & ICE & -- & -- & \num{0.00151} & \num{4.510e-06} & -- & \num{6.521e-06} \\
+\midrule
+Eutrophication, marine & kg N eq & EV360 & \num{0.0139} & -- & -- & \num{3.318e-05} & \num{1.913e-08} & \num{2.505e-05} \\
+ &  & EV850 & \num{0.0169} & -- & -- & \num{3.644e-05} & \num{2.221e-08} & \num{4.897e-05} \\
+ &  & ICE & -- & \num{0.0035} & \num{0.00654} & \num{3.199e-05} & \num{1.818e-08} & \num{1.043e-05} \\
+\midrule
+Eutrophication, terrestrial & mol N eq & EV360 & \num{0.136} & -- & -- & \num{3.571e-04} & \num{3.795e-08} & \num{2.343e-04} \\
+ &  & EV850 & \num{0.165} & -- & -- & \num{3.922e-04} & \num{4.407e-08} & \num{4.841e-04} \\
+ &  & ICE & -- & \num{0.0391} & \num{0.0676} & \num{3.443e-04} & \num{3.607e-08} & \num{1.125e-04} \\
+\midrule
+Freshwater ecotoxicity & CTUe & EV360 & \num{29.2} & -- & -- & \num{0.158} & \num{0.00296} & \num{0.215} \\
+ &  & EV850 & \num{35.4} & -- & -- & \num{0.175} & \num{0.00344} & \num{0.415} \\
+ &  & ICE & -- & \num{0.0561} & \num{49} & \num{0.152} & \num{0.00281} & \num{0.096} \\
+\midrule
+Freshwater ecotoxicity (inorganics) & CTUe & EV360 & \num{27.9} & -- & -- & \num{0.154} & \num{0.00296} & \num{0.204} \\
+ &  & EV850 & \num{33.8} & -- & -- & \num{0.17} & \num{0.00344} & \num{0.401} \\
+ &  & ICE & -- & \num{0.031} & \num{45.6} & \num{0.148} & \num{0.00281} & \num{0.0883} \\
+\midrule
+Freshwater ecotoxicity (organics) & CTUe & EV360 & \num{1.32} & -- & -- & \num{0.00432} & -- & \num{0.0106} \\
+ &  & EV850 & \num{1.6} & -- & -- & \num{0.00478} & -- & \num{0.0146} \\
+ &  & ICE & -- & \num{0.0252} & \num{3.32} & \num{0.00416} & -- & \num{0.00774} \\
+\midrule
+Human toxicity, cancer effects & CTUh & EV360 & \num{2.505e-09} & -- & -- & \num{4.725e-12} & \num{2.522e-13} & \num{1.263e-11} \\
+ &  & EV850 & \num{3.033e-09} & -- & -- & \num{5.259e-12} & \num{2.928e-13} & \num{1.793e-11} \\
+ &  & ICE & -- & \num{6.689e-10} & \num{1.165e-09} & \num{4.540e-12} & \num{2.397e-13} & \num{1.013e-11} \\
+\midrule
+Human toxicity, cancer effects (inorganics) & CTUh & EV360 & \num{1.279e-09} & -- & -- & \num{1.847e-12} & \num{2.522e-13} & \num{9.859e-12} \\
+ &  & EV850 & \num{1.548e-09} & -- & -- & \num{2.066e-12} & \num{2.928e-13} & \num{1.790e-11} \\
+ &  & ICE & -- & \num{4.217e-11} & \num{6.447e-10} & \num{1.773e-12} & \num{2.397e-13} & \num{5.321e-12} \\
+\midrule
+Human toxicity, cancer effects (organics) & CTUh & EV360 & \num{1.226e-09} & -- & -- & \num{2.877e-12} & -- & \num{2.767e-12} \\
+ &  & EV850 & \num{1.484e-09} & -- & -- & \num{3.193e-12} & -- & \num{2.384e-14} \\
+ &  & ICE & -- & \num{6.267e-10} & \num{5.200e-10} & \num{2.767e-12} & -- & \num{4.807e-12} \\
+\midrule
+Human toxicity, non-cancer effects & CTUh & EV360 & \num{8.369e-08} & -- & -- & \num{1.516e-10} & \num{1.053e-10} & \num{9.286e-10} \\
+ &  & EV850 & \num{1.013e-07} & -- & -- & \num{1.693e-10} & \num{1.223e-10} & \num{1.664e-09} \\
+ &  & ICE & -- & \num{1.340e-08} & \num{3.717e-08} & \num{1.456e-10} & \num{1.001e-10} & \num{5.110e-10} \\
+\midrule
+Human toxicity, non-cancer effects (inorganics) & CTUh & EV360 & \num{8.056e-08} & -- & -- & \num{1.385e-10} & \num{1.053e-10} & \num{8.785e-10} \\
+ &  & EV850 & \num{9.753e-08} & -- & -- & \num{1.548e-10} & \num{1.223e-10} & \num{1.576e-09} \\
+ &  & ICE & -- & \num{6.111e-09} & \num{3.191e-08} & \num{1.330e-10} & \num{1.001e-10} & \num{4.840e-10} \\
+\midrule
+Human toxicity, non-cancer effects (organics) & CTUh & EV360 & \num{3.135e-09} & -- & -- & \num{1.309e-11} & -- & \num{5.006e-11} \\
+ &  & EV850 & \num{3.795e-09} & -- & -- & \num{1.445e-11} & -- & \num{8.809e-11} \\
+ &  & ICE & -- & \num{7.290e-09} & \num{5.257e-09} & \num{1.261e-11} & -- & \num{2.699e-11} \\
+\midrule
+Ionising radiation & kBq U235 eq & EV360 & \num{1.63} & -- & -- & \num{9.564e-04} & -- & \num{0.00149} \\
+ &  & EV850 & \num{1.97} & -- & -- & \num{0.00106} & -- & \num{0.00314} \\
+ &  & ICE & -- & -- & \num{0.0886} & \num{9.205e-04} & -- & \num{5.735e-04} \\
+\midrule
+Land use & Pt & EV360 & \num{24.8} & -- & -- & \num{1.16} & -- & \num{0.0816} \\
+ &  & EV850 & \num{30} & -- & -- & \num{1.27} & -- & \num{0.152} \\
+ &  & ICE & -- & -- & \num{25.5} & \num{1.12} & -- & \num{0.0422} \\
+\midrule
+Ozone depletion & kg CFC-11 eq & EV360 & \num{1.874e-07} & -- & -- & \num{4.619e-10} & -- & \num{1.625e-09} \\
+ &  & EV850 & \num{2.269e-07} & -- & -- & \num{5.128e-10} & -- & \num{4.217e-09} \\
+ &  & ICE & -- & -- & \num{4.154e-07} & \num{4.442e-10} & -- & \num{1.263e-10} \\
+\midrule
+Particulate matter & DALY & EV360 & \num{4.775e-07} & -- & -- & \num{3.096e-09} & \num{1.317e-09} & \num{1.435e-09} \\
+ &  & EV850 & \num{5.781e-07} & -- & -- & \num{3.400e-09} & \num{1.530e-09} & \num{2.972e-09} \\
+ &  & ICE & -- & \num{3.590e-08} & \num{2.708e-07} & \num{2.985e-09} & \num{1.252e-09} & \num{6.480e-10} \\
+\midrule
+Photochemical ozone formation & kg NMVOC eq & EV360 & \num{0.0478} & -- & -- & \num{1.724e-04} & \num{2.757e-09} & \num{7.337e-05} \\
+ &  & EV850 & \num{0.0578} & -- & -- & \num{1.895e-04} & \num{3.201e-09} & \num{1.485e-04} \\
+ &  & ICE & -- & \num{0.0103} & \num{0.0586} & \num{1.661e-04} & \num{2.620e-09} & \num{3.679e-05} \\
+\midrule
+Resource use, fossils & MJ & EV360 & \num{210} & -- & -- & \num{0.387} & -- & \num{0.222} \\
+ &  & EV850 & \num{254} & -- & -- & \num{0.427} & -- & \num{0.445} \\
+ &  & ICE & -- & -- & \num{368} & \num{0.372} & -- & \num{0.108} \\
+\midrule
+Resource use, minerals and metals & kg Sb eq & EV360 & \num{1.959e-05} & -- & -- & \num{1.196e-07} & -- & \num{1.758e-06} \\
+ &  & EV850 & \num{2.372e-05} & -- & -- & \num{1.359e-07} & -- & \num{3.512e-06} \\
+ &  & ICE & -- & -- & \num{7.307e-06} & \num{1.143e-07} & -- & \num{7.702e-07} \\
+\midrule
+Water use & m$^3$ depr & EV360 & \num{5.06} & -- & -- & \num{0.00543} & -- & \num{0.0169} \\
+ &  & EV850 & \num{6.13} & -- & -- & \num{0.00603} & -- & \num{0.0401} \\
+ &  & ICE & -- & -- & \num{0.623} & \num{0.00523} & -- & \num{0.00391} \\
+\bottomrule
+\end{tabular}
+\end{table*}

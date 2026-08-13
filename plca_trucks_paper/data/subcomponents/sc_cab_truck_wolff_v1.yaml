@@ -1,0 +1,147 @@
+code: sc_cab_truck_wolff_v1
+name: cab for truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: cab for truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.021843539965961868
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.0006923010355669658
+  input_name: market for magnesium
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: magnesium
+- type: technosphere
+  input_db: bg
+  amount: 0.00028845876481956907
+  input_name: market for zinc
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: zinc
+- type: technosphere
+  input_db: bg
+  amount: 0.028716070037788102
+  input_name: market for fibre, cotton
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: fibre, cotton
+- type: technosphere
+  input_db: bg
+  amount: 0.00040384227074739674
+  input_name: plastic granulate production, unspecified, recycled, formal sector
+  input_unit: kilogram
+  input_location: IN
+  input_reference_product: plastic granulate, unspecified, recycled
+- type: technosphere
+  input_db: bg
+  amount: 0.11471283929962213
+  input_name: market for flat glass, uncoated
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: flat glass, uncoated
+- type: technosphere
+  input_db: bg
+  amount: 0.033792944298612515
+  input_name: market for alkyd paint, white, without solvent, in 60% solution state
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: alkyd paint, white, without solvent, in 60% solution state
+- type: technosphere
+  input_db: bg
+  amount: 0.5950832203536506
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage
+- type: technosphere
+  input_db: bg
+  amount: 1.483918423861309
+  input_name: market group for heat, district or industrial, natural gas
+  input_unit: megajoule
+  input_location: RER
+  input_reference_product: heat, district or industrial, natural gas
+- type: technosphere
+  input_db: bg
+  amount: 0.01984596301958635
+  input_name: market group for tap water
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: tap water
+- type: technosphere
+  input_db: bg
+  amount: 7.93261603253815e-05
+  input_name: market for oxygen, liquid
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: oxygen, liquid
+- type: technosphere
+  input_db: bg
+  amount: 7.211469120489227e-06
+  input_name: market for acetylene
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: acetylene
+- type: technosphere
+  input_db: bg
+  amount: 0.000158652320650763
+  input_name: market for nitrogen, liquid
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: nitrogen, liquid
+- type: technosphere
+  input_db: bg
+  amount: 0.0003389390486629936
+  input_name: market for carbon dioxide, liquid
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: carbon dioxide, liquid
+- type: technosphere
+  input_db: bg
+  amount: 0.003298970532106647
+  input_name: market group for natural gas, high pressure
+  input_unit: cubic meter
+  input_location: GLO
+  input_reference_product: natural gas, high pressure
+- type: technosphere
+  input_db: bg
+  amount: 0.4397914443130355
+  input_name: market for reinforcing steel
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: reinforcing steel
+- type: technosphere
+  input_db: bg
+  amount: 0.008120114229670869
+  input_name: market for synthetic rubber
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: synthetic rubber
+- type: technosphere
+  input_db: bg
+  amount: 0.013045547638965012
+  input_name: market for aluminium alloy, AlLi
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium alloy, AlLi
+- type: technosphere
+  input_db: bg
+  amount: 0.18544292843338045
+  input_name: market for polypropylene, granulate
+  input_unit: kilogram
+  input_location: CN
+  input_reference_product: polypropylene, granulate
+- type: technosphere
+  input_db: bg
+  amount: 0.1531499697118297
+  input_name: market for phenolic resin
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: phenolic resin

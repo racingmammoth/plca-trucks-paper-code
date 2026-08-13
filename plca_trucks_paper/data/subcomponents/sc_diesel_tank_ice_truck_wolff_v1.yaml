@@ -1,0 +1,35 @@
+code: sc_diesel_tank_ice_truck_wolff_v1
+name: diesel tank for ICE truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: diesel tank for ICE truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 6.368471953578336
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage
+- type: technosphere
+  input_db: bg
+  amount: 1.0
+  input_name: market for aluminium, wrought alloy
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium, wrought alloy
+- type: technosphere
+  input_db: bg
+  amount: 1.0
+  input_name: market for metal working, average for aluminium product manufacturing
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: metal working, average for aluminium product manufacturing
+- type: technosphere
+  input_db: bg
+  amount: 0.0967
+  input_name: market for welding, arc, aluminium
+  input_unit: meter
+  input_location: GLO
+  input_reference_product: welding, arc, aluminium

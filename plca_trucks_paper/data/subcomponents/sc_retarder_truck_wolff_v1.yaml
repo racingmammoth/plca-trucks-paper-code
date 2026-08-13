@@ -1,0 +1,21 @@
+code: sc_retarder_truck_wolff_v1
+name: retarder for truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: retarder for truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 1.0
+  input_name: metal working, average for steel product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for steel product manufacturing
+- type: technosphere
+  input_db: bg
+  amount: 1.0
+  input_name: market for steel, low-alloyed
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed

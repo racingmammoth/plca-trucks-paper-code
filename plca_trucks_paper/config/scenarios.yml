@@ -1,0 +1,64 @@
+version: 1.0
+
+# TODO update infos about where the data on dens comes from
+# TODO delete dens_small?
+
+meta:
+  name: "Foreground scenario definitions"
+
+libraries:
+  schedules:
+    dens_default:
+      2025: 0.05
+      2030: 0.15
+      2035: 0.25
+      2040: 0.35
+      2045: 0.45
+      2050: 0.55
+
+    # Table7.1 of Hill, adjusted with 
+    # mass of steel in frame m_steel (3439 * 0.842857 = 2898.585223) / mass of empty vehicle m_empty (15t),
+    # applied from 2025 onwards with uptake factor f=50%
+    # R_hill = {2025: 0.076, 2030: 0.080, 2040: 0.101, 2050: 0.106} (total reduction of empty weight)
+    # lw_year = (f * R_hill[year] * (m_empty / m_steel))
+
+    lw_default:
+      2025: 0.1966
+      2030: 0.2070
+      2035: 0.2342
+      2040: 0.2613
+      2045: 0.2678
+      2050: 0.2743
+
+scenarios:
+  baseline:
+    description: "No regulation change, no density improv, no lightweighting"
+    modifiers: []
+
+  eu_42t_only:
+    description: "EU regulation increases permitted GVW 40t -> 42t"
+    modifiers:
+      - type: truck_field_override
+        field: gross_vehicle_weight_kg
+        value: 42000
+
+  density:
+    description: "Battery density improvement"
+    modifiers:
+      - type: param_schedule
+        name: battery_density_relative_improvement
+        schedule_ref: dens_default
+
+  lightweighting:
+    description: "Lightweighting (default)"
+    modifiers:
+      - type: param_schedule
+        name: lightweighting_relative_reduction
+        schedule_ref: lw_default
+
+  combo_large_lw_eu42:
+    description: "density + lightweighting + EU 42t"
+    modifiers:
+      - ref: density
+      - ref: lightweighting
+      - ref: eu_42t_only

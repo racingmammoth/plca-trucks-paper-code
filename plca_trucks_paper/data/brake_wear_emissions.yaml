@@ -1,0 +1,199 @@
+code: treatment_of_brake_wear_emissions_v1
+name: treatment of brake wear emissions, lorry
+unit: kilogram
+location: RER
+reference_product: treatment of brake wear emissions, lorry
+comment: ''
+exchanges:
+- type: biosphere
+  input_db: bio
+  input_code: ff65658c-2d39-44a2-b23e-7ec3c644f064
+  amount: 0.00205
+  input_name: Aluminium III
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: dc6dbdaa-9f13-43a8-8af5-6603688c6ad0
+  amount: 6.75e-05
+  input_name: Arsenic ion
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 7e246e3a-5cff-43fc-a8e6-02d191424559
+  amount: 0.03852
+  input_name: Barium II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: c24f5894-f95e-4661-ba76-130397348894
+  amount: 4.0e-05
+  input_name: Bromine
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: b87016c6-ac91-4414-98ce-fb665e0a6d2e
+  amount: 0.0077
+  input_name: Calcium II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 1c5a7322-9261-4d59-a692-adde6c12de92
+  amount: 2.24e-05
+  input_name: Cadmium II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 39d1390a-ded6-41cb-a536-d47510bf2fbc
+  amount: 0.0015
+  input_name: Chlorine
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: f0e28a62-ddf9-4c93-af81-676a58c3f2d4
+  amount: 6.4000000000000006e-06
+  input_name: Cobalt II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: e142b577-e934-4085-9a07-3983d4d92afb
+  amount: 0.002311
+  input_name: Chromium III
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: ec8144d6-d123-43b1-9c17-a295422a0498
+  amount: 0.051112
+  input_name: Copper ion
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 8dba66e2-0f2e-4038-84ef-1e40b4f573a6
+  amount: 0.209667
+  input_name: Iron ion
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 756b1234-887b-406e-88ed-b50ba4694f09
+  amount: 0.0005235
+  input_name: Potassium I
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: aeefa758-5f4f-4bb4-a28a-4075e81f2fde
+  amount: 0.04457
+  input_name: Magnesium
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 295060ba-3c3d-45e4-99ca-e17b1204b553
+  amount: 0.00246
+  input_name: Manganese II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 640e30d2-3158-4a1a-82ef-fd0c72922c9a
+  amount: 0.01
+  input_name: Molybdenum VI
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 235b2f02-ff98-4da9-82e2-e4246c7b7990
+  amount: 0.00774
+  input_name: Sodium I
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 87883a4e-1e3e-4c9d-90c0-f1bea36f8014
+  amount: 3.0e-05
+  input_name: Ammonia
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: a5506f4b-113f-4713-95c3-c819dde6e48b
+  amount: 0.000327
+  input_name: Nickel II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 5e7cf95c-9cc3-4479-89af-55377b3db99c
+  amount: 0.0016
+  input_name: Nitrate
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 8e123669-94d3-41d8-9480-a79211fe7c43
+  amount: 0.006072
+  input_name: Lead II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: fd7aa71c-508c-480d-81a6-8052aad92646
+  amount: 0.0128
+  input_name: Sulfur dioxide
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 77927dac-dea3-429d-a434-d5a71d92c4f7
+  amount: 0.01
+  input_name: Antimony ion
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 454c61fd-c52b-4a04-9731-f141bb7b5264
+  amount: 2.0e-05
+  input_name: Selenium IV
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: e98b9661-2844-49dc-9ae4-855b9912c700
+  amount: 0.0679
+  input_name: Silicon
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 9b00c244-fcce-4d38-922b-601a81f2ba34
+  amount: 0.0334
+  input_name: Sulfate
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 0d9f52b2-f2d5-46a3-90a3-e22ef252cc37
+  amount: 0.00052
+  input_name: Strontium II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: b15d845f-810e-4614-8633-af8bab2014ee
+  amount: 0.0036
+  input_name: Titanium ion
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 591b0a62-8064-4697-86ed-47bfa1f8b5e6
+  amount: 0.00066
+  input_name: Vanadium V
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 5ce378a0-b48d-471c-977d-79681521efde
+  amount: 0.008676
+  input_name: Zinc II
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 66020d27-7ae4-4e59-83a3-89214b72c40a
+  amount: 0.02
+  input_name: Particulate Matter, > 10 um
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: b967e1bf-f09b-4c89-8740-ace21db47bba
+  amount: 0.49
+  input_name: Particulate Matter, > 2.5 um and < 10um
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 21e46cb8-6233-4c99-bac3-c41d2ab99498
+  amount: 0.39
+  input_name: Particulate Matter, < 2.5 um
+  input_unit: kilogram

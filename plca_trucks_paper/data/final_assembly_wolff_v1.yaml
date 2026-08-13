@@ -1,0 +1,44 @@
+code: final_assembly_wolff_v1
+name: final assembly for truck (Wolff)
+unit: unit
+location: GLO
+reference_product: final assembly for truck (Wolff)
+comment: 'absolute, should not be scaled!'
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 751.0
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage
+- type: technosphere
+  input_db: bg
+  amount: 4892.8
+  input_name: market group for heat, district or industrial, natural gas
+  input_unit: megajoule
+  input_location: RER
+  input_reference_product: heat, district or industrial, natural gas
+- type: technosphere
+  input_db: bg
+  amount: 42070.0
+  input_name: market group for tap water
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: tap water
+- type: biosphere
+  input_db: bio
+  input_code: 629ffbca-ca71-4e4b-a006-ca9bdd9cd1df
+  amount: 2.09
+  input_name: Water, salt, ocean
+  input_unit: cubic meter
+  input_categories:
+  - natural resource
+  - in water
+- type: technosphere
+  input_db: bg
+  amount: 15000.0
+  input_name: transport, freight, lorry, 16-32 metric ton, diesel, EURO 6
+  input_unit: ton kilometer
+  input_location: RER
+  input_reference_product: transport, freight, lorry, 16-32 metric ton, diesel, EURO 6

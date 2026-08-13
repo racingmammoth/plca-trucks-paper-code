@@ -1,0 +1,98 @@
+version: 1.0
+
+# locations not set in here -> they turn out null in the model
+# could avoid, but a little bit of work
+# TODO consider removing location from the data model?
+
+meta:
+  name: "specs for production of trucks"
+  unit: "unit"
+
+# NOTE: amounts are injected from Python
+# We just define the component list and wire the product -> components here.
+
+components:
+  - code: "sc_electric_motor_truck_wolff_v1"
+    amount: "{electric_motor_amount}"
+    mass_kg: "{electric_motor_amount}"
+    applicability: "ev"
+
+  - code: "sc_cab_truck_wolff_v1"
+    amount: "{cab_amount}"
+    mass_kg: "{cab_amount}"
+    applicability: "both"
+
+  - code: "sc_tires_wheels_truck_wolff_v1"
+    amount: "{tires_wheels_amount}"
+    mass_kg: "{tires_wheels_amount}"
+    applicability: "both"
+
+  - code: "sc_retarder_truck_wolff_v1"
+    amount: "{retarder_amount}"
+    mass_kg: "{retarder_amount}"
+    applicability: "both"
+
+  - code: "sc_battery_truck_wolff_v1"
+    amount: "{battery_amount}"
+    mass_kg: "{battery_amount}"
+    applicability: "ev"
+
+  - code: "sc_frame_truck_wolff_v1"
+    amount: "{frame_amount}"
+    mass_kg: "{frame_amount}"
+    applicability: "both"
+
+  - code: "sc_gearbox_truck_wolff_v1"
+    amount: "{gearbox_amount}"
+    mass_kg: "{gearbox_amount}"
+    applicability: "both"
+
+  - code: "sc_other_components_ev_truck_wolff_v1"
+    amount: "{others_ev_amount}"
+    mass_kg: "{others_ev_amount}"
+    applicability: "ev"
+
+  - code: "final_assembly_wolff_v1"
+    amount: "{final_assembly_amount}"
+    mass_kg: "0" # assembly does not add any mass!
+    applicability: "both"
+
+  - code: "sc_power_electronics_truck_wolff_v1"
+    amount: "{power_electronics_amount}"
+    mass_kg: "{power_electronics_amount}"
+    applicability: "both"
+
+  - code: "sc_suspension_for_truck_wolff_v1"
+    amount: "{suspension_amount}"
+    mass_kg: "{suspension_amount}"
+    applicability: "both"
+
+  - code: "sc_engine_ice_truck_wolff_v1"
+    amount: "{engine_amount}"
+    mass_kg: "{engine_amount}"
+    applicability: "ice"
+
+  - code: "sc_exhaust_ice_truck_wolff_v1"
+    amount: "{exhaust_amount}"
+    mass_kg: "{exhaust_amount}"
+    applicability: "ice"
+
+  - code: "sc_diesel_tank_ice_truck_wolff_v1"
+    amount: "{diesel_tank_amount}"
+    mass_kg: "{diesel_tank_amount}"
+    applicability: "ice"
+
+  - code: "sc_transmission_ice_truck_wolff_v1"
+    amount: "{transmission_amount}"
+    mass_kg: "{transmission_amount}"
+    applicability: "ice"
+
+  - code: "sc_other_components_ice_truck_wolff_v1"
+    amount: "{others_ice_amount}"
+    mass_kg: "{others_ice_amount}"
+    applicability: "ice"
+
+  - code: "lightweighting_of_frame_truck_v1"
+    amount: "{lightweighting_amount}"
+    mass_kg: "-{lightweighting_amount}" # negative mass for reduction!
+    applicability: "both"

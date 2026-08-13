@@ -1,0 +1,210 @@
+version: 1.0
+
+meta:
+  name: "More or less all parameters for our study"
+
+temporal_mode: "static"
+
+trucks:
+  - name: "EV 390kw 850kwh_highlifetime"
+    id: "ev_390kw_850kwh_highlifetime"
+    powertrain: "ev"
+    motor_power_kw: 390
+    battery_size_kwh: 850
+    gross_vehicle_weight_kg: 40000
+    load_factor: 0.36
+    specific_kWh_per_km: 1.24
+    reference_weight_kg: 23000 # Basma
+    weight_correction_factor: 0.000025 # kwh / km / kg, derived from ifeu
+
+temporal_mode: "static"
+
+lcia_methods:
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'acidification',
+     'accumulated exceedance (AE)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'climate change',
+     'global warming potential (GWP100)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'climate change: biogenic',
+     'global warming potential (GWP100)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'climate change: fossil',
+     'global warming potential (GWP100)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'climate change: land use and land use change',
+     'global warming potential (GWP100)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'ecotoxicity: freshwater',
+     'comparative toxic unit for ecosystems (CTUe)'
+    ]
+  - ['ecoinvent-3.12',
+      'EF v3.1',
+     'ecotoxicity: freshwater, inorganics',
+     'comparative toxic unit for ecosystems (CTUe)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'ecotoxicity: freshwater, organics',
+     'comparative toxic unit for ecosystems (CTUe)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'energy resources: non-renewable',
+     'abiotic depletion potential (ADP): fossil fuels'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'eutrophication: freshwater',
+     'fraction of nutrients reaching freshwater end compartment (P)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'eutrophication: marine',
+     'fraction of nutrients reaching marine end compartment (N)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'eutrophication: terrestrial',
+     'accumulated exceedance (AE)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'human toxicity: carcinogenic',
+     'comparative toxic unit for human (CTUh)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'human toxicity: carcinogenic, inorganics',
+     'comparative toxic unit for human (CTUh)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'human toxicity: carcinogenic, organics',
+     'comparative toxic unit for human (CTUh)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'human toxicity: non-carcinogenic',
+     'comparative toxic unit for human (CTUh)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'human toxicity: non-carcinogenic, inorganics',
+     'comparative toxic unit for human (CTUh)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'human toxicity: non-carcinogenic, organics',
+     'comparative toxic unit for human (CTUh)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'ionising radiation: human health',
+     'human exposure efficiency relative to u235'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'land use',
+     'soil quality index'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'material resources: metals/minerals',
+     'abiotic depletion potential (ADP): elements (ultimate reserves)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'ozone depletion',
+     'ozone depletion potential (ODP)'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'particulate matter formation',
+     'impact on human health'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'photochemical oxidant formation: human health',
+     'tropospheric ozone concentration increase'
+    ]
+  - ['ecoinvent-3.12',
+     'EF v3.1',
+     'water use',
+     'user deprivation potential (deprivation-weighted water consumption)'
+    ]
+
+countries:
+  ['NO', 'DE', 'PL']
+
+
+scenarios:
+  - baseline
+
+
+years:
+  - 2025
+  
+params:
+  parameters:
+    # common items
+    cab_amount: 1153                # Ricardo (body amount!)
+    tires_wheels_amount: 1422       # Ricardo
+    retarder_amount: 67.2           # Sacchi
+    frame_amount: 3439              # Ricardo
+    gearbox_amount: 201.6           # Wolff
+    others_ev_amount: 2192.55       # Inferred from Ricardo (match kerb weight = 15t for ice)
+    power_electronics_amount: 265   # Ricardo (electrical_system)
+    suspension_amount: 3440         # Ricardo (suspension + breaking)
+
+    # bev only
+    electric_motor_per_kw: 1.34166  # Wolff / Nordeloef
+    battery_amount_per_kwh: 7.02016 # Dai et al gravimetric value
+
+    # ice only
+    engine_amount: 1140             # Wolff
+    exhaust_amount: 203             # Wolff
+    diesel_tank_amount: 51.65       # Wolff
+    transmission_amount: 366        # Wolff
+    others_ice_amount: 2192.55      # Inferred from Ricardo (match kerb weight = 15t for ice)
+
+    final_assembly_amount: 1        # unit
+
+    lightweighting_amount: 0        # kg (reduced)
+
+    reference_ei_activity: "transport, freight, lorry >32 metric ton, EURO6"
+
+    gross_vehicle_weight_kg: 40000
+    
+    gross_vehicle_weight_ei_kg: 29960                   # from ecoinvent
+    diesel_usage_ei_l_per_tkm: 0.3                      # from ecoinvent
+    load_factor_ei: 15.96                               # from ecoinvent
+    road_maint_amount_per_tkm_ei: 0.000223185020417881  # from ecoinvent - should perhaps find better solution!
+    road_amount_per_tkm_ei: 0.00105                     # from ecoinvent - should perhaps find better solution!
+
+    lifetime_km: 1200000
+    average_speed_kmh: 80
+    number_years: 10
+
+    charging_losses: 0.05 # percent
+
+  # Where the structural spec (with {placeholders}) lives (relative to this file)
+  product_spec_path: "specs/product.yml"
+  eol_spec_path: "specs/eol.yml"
+  operation_spec_path: "specs/operation.yml"
+  maintenance_spec_path: "specs/maintenance.yml"
+  infrastructure_spec_path: "specs/infrastructure.yml"
+  ne_emissions_spec_path: "specs/non_exhaust_emissions.yml"
+  hvac_path: "hvac_ei_location_annual_mean_kw_tas.csv"

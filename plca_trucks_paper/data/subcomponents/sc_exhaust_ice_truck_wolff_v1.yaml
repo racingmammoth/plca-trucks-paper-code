@@ -1,0 +1,35 @@
+code: sc_exhaust_ice_truck_wolff_v1
+name: exhaust for ICE truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: exhaust for ICE truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.9698533031406912
+  input_name: market for steel, low-alloyed
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed
+- type: technosphere
+  input_db: bg
+  amount: 0.0001476814019887762
+  input_name: market for platinum
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: platinum
+- type: technosphere
+  input_db: bg
+  amount: 0.029999015457320078
+  input_name: market for aluminium oxide, non-metallurgical
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: aluminium oxide, non-metallurgical
+- type: technosphere
+  input_db: bg
+  amount: 0.4597814315250567
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage

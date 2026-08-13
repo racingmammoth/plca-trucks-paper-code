@@ -1,0 +1,42 @@
+code: sc_frame_truck_wolff_v1
+name: frame for truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: frame for truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.15714285714285714
+  input_name: market for aluminium alloy, AlLi
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium alloy, AlLi
+- type: technosphere
+  input_db: bg
+  amount: 0.8428571428571427
+  input_name: market for reinforcing steel
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: reinforcing steel
+- type: technosphere
+  input_db: bg
+  amount: 0.001756440281030445
+  input_name: welding, arc, aluminium
+  input_unit: meter
+  input_location: RER
+  input_reference_product: welding, arc, aluminium
+- type: technosphere
+  input_db: bg
+  amount: 0.15714285714285714
+  input_name: metal working, average for aluminium product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for aluminium product manufacturing
+- type: technosphere
+  input_db: bg
+  amount: 0.8428571428571427
+  input_name: metal working, average for steel product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for steel product manufacturing

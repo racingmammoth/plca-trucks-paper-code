@@ -1,0 +1,17 @@
+version: 1.0
+
+meta:
+  name: "specs for infrastucture items of trucks"
+  unit: "ton-kilometer"
+
+infrastructure_items:
+  - db: "{bg_db_name}"
+    name: "market for road maintenance"
+    location: "RoW"
+    amount_per_tkm: "{road_maint_amount_per_tkm}"
+    unit: "meter-year"
+
+  - db: "{bg_db_name}"
+    name: "market for road"
+    amount_per_tkm: "{road_amount_per_tkm}"
+    unit: "meter-year"

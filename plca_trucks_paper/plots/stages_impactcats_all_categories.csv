@@ -1,0 +1,287 @@
+truck_id,impact_category,node_role,value_per_tkm
+EV360,Acidification,Infrastructure and Maintenance,0.0001107186164610126
+EV360,Climate change,Infrastructure and Maintenance,0.03929336323260574
+EV360,Freshwater ecotoxicity,Infrastructure and Maintenance,0.15820787680268758
+EV360,Freshwater ecotoxicity (inorganics),Infrastructure and Maintenance,0.15388737600139452
+EV360,Freshwater ecotoxicity (organics),Infrastructure and Maintenance,0.004320500801292076
+EV360,"Resource use, fossils",Infrastructure and Maintenance,0.3867567993922888
+EV360,"Eutrophication, freshwater",Infrastructure and Maintenance,4.6878902389120825e-06
+EV360,"Eutrophication, marine",Infrastructure and Maintenance,3.317692223618483e-05
+EV360,"Eutrophication, terrestrial",Infrastructure and Maintenance,0.0003571016892894295
+EV360,"Human toxicity, cancer effects",Infrastructure and Maintenance,4.72462312133198e-12
+EV360,"Human toxicity, cancer effects (inorganics)",Infrastructure and Maintenance,1.847259511335638e-12
+EV360,"Human toxicity, cancer effects (organics)",Infrastructure and Maintenance,2.8773636099963426e-12
+EV360,"Human toxicity, non-cancer effects",Infrastructure and Maintenance,1.5162572658082958e-10
+EV360,"Human toxicity, non-cancer effects (inorganics)",Infrastructure and Maintenance,1.3853200195476552e-10
+EV360,"Human toxicity, non-cancer effects (organics)",Infrastructure and Maintenance,1.3093724626127068e-11
+EV360,Ionising radiation,Infrastructure and Maintenance,0.0009564282533928255
+EV360,Land use,Infrastructure and Maintenance,1.1630393635312943
+EV360,"Resource use, minerals and metals",Infrastructure and Maintenance,1.195990208113614e-07
+EV360,Ozone depletion,Infrastructure and Maintenance,4.6190067016171946e-10
+EV360,Particulate matter,Infrastructure and Maintenance,3.095602412035285e-09
+EV360,Photochemical ozone formation,Infrastructure and Maintenance,0.00017235144778493693
+EV360,Water use,Infrastructure and Maintenance,0.0054339969176551515
+EV850,Acidification,Infrastructure and Maintenance,0.0001222179751119179
+EV850,Climate change,Infrastructure and Maintenance,0.04339270066617948
+EV850,Freshwater ecotoxicity,Infrastructure and Maintenance,0.17455055789162927
+EV850,Freshwater ecotoxicity (inorganics),Infrastructure and Maintenance,0.1697704870804626
+EV850,Freshwater ecotoxicity (organics),Infrastructure and Maintenance,0.004780070811165636
+EV850,"Resource use, fossils",Infrastructure and Maintenance,0.42718467825748657
+EV850,"Eutrophication, freshwater",Infrastructure and Maintenance,5.196295577686299e-06
+EV850,"Eutrophication, marine",Infrastructure and Maintenance,3.6442397392162194e-05
+EV850,"Eutrophication, terrestrial",Infrastructure and Maintenance,0.0003921562656978357
+EV850,"Human toxicity, cancer effects",Infrastructure and Maintenance,5.259392070043776e-12
+EV850,"Human toxicity, cancer effects (inorganics)",Infrastructure and Maintenance,2.065937842476702e-12
+EV850,"Human toxicity, cancer effects (organics)",Infrastructure and Maintenance,3.1934542275670758e-12
+EV850,"Human toxicity, non-cancer effects",Infrastructure and Maintenance,1.6929246153817517e-10
+EV850,"Human toxicity, non-cancer effects (inorganics)",Infrastructure and Maintenance,1.5484104806697386e-10
+EV850,"Human toxicity, non-cancer effects (organics)",Infrastructure and Maintenance,1.4451413471274411e-11
+EV850,Ionising radiation,Infrastructure and Maintenance,0.0010584999094871083
+EV850,Land use,Infrastructure and Maintenance,1.270295909665239
+EV850,"Resource use, minerals and metals",Infrastructure and Maintenance,1.3589613720946877e-07
+EV850,Ozone depletion,Infrastructure and Maintenance,5.128337750705994e-10
+EV850,Particulate matter,Infrastructure and Maintenance,3.4004033310174823e-09
+EV850,Photochemical ozone formation,Infrastructure and Maintenance,0.00018951580697008452
+EV850,Water use,Infrastructure and Maintenance,0.006027468249704051
+ICE,Acidification,Infrastructure and Maintenance,0.00010662669740337593
+ICE,Climate change,Infrastructure and Maintenance,0.037837172464817784
+ICE,Freshwater ecotoxicity,Infrastructure and Maintenance,0.15238028892181646
+ICE,Freshwater ecotoxicity (inorganics),Infrastructure and Maintenance,0.1482218315303753
+ICE,Freshwater ecotoxicity (organics),Infrastructure and Maintenance,0.004158457391441148
+ICE,"Resource use, fossils",Infrastructure and Maintenance,0.3724065668094055
+ICE,"Eutrophication, freshwater",Infrastructure and Maintenance,4.509936788819865e-06
+ICE,"Eutrophication, marine",Infrastructure and Maintenance,3.1990158058549956e-05
+ICE,"Eutrophication, terrestrial",Infrastructure and Maintenance,0.00034434831788437834
+ICE,"Human toxicity, cancer effects",Infrastructure and Maintenance,4.5403873301780685e-12
+ICE,"Human toxicity, cancer effects (inorganics)",Infrastructure and Maintenance,1.7731311388861772e-12
+ICE,"Human toxicity, cancer effects (organics)",Infrastructure and Maintenance,2.7672561912918923e-12
+ICE,"Human toxicity, non-cancer effects",Infrastructure and Maintenance,1.4560290631352803e-10
+ICE,"Human toxicity, non-cancer effects (inorganics)",Infrastructure and Maintenance,1.3299260802540094e-10
+ICE,"Human toxicity, non-cancer effects (organics)",Infrastructure and Maintenance,1.2610298288186963e-11
+ICE,Ionising radiation,Infrastructure and Maintenance,0.0009204831935569266
+ICE,Land use,Infrastructure and Maintenance,1.1230127389707973
+ICE,"Resource use, minerals and metals",Infrastructure and Maintenance,1.1433247656032193e-07
+ICE,Ozone depletion,Infrastructure and Maintenance,4.441834290436288e-10
+ICE,Particulate matter,Infrastructure and Maintenance,2.9848456735659235e-09
+ICE,Photochemical ozone formation,Infrastructure and Maintenance,0.00016614251715458647
+ICE,Water use,Infrastructure and Maintenance,0.005226814650270448
+EV360,Acidification,Electricity supply,0.0849335513685023
+EV360,Acidification,Non-exhaust emissions,4.6709089485878775e-08
+EV360,Acidification,Vehicle Production and EoL,0.00016960510321489093
+EV360,Climate change,Electricity supply,30.017941219245618
+EV360,Climate change,Non-exhaust emissions,0.0
+EV360,Climate change,Vehicle Production and EoL,0.033852937247308
+EV360,Freshwater ecotoxicity,Electricity supply,29.23768683888394
+EV360,Freshwater ecotoxicity,Non-exhaust emissions,0.002960694863036
+EV360,Freshwater ecotoxicity,Vehicle Production and EoL,0.21512752061101784
+EV360,Freshwater ecotoxicity (inorganics),Electricity supply,27.9171778744031
+EV360,Freshwater ecotoxicity (inorganics),Non-exhaust emissions,0.002960694863036
+EV360,Freshwater ecotoxicity (inorganics),Vehicle Production and EoL,0.20449191214792026
+EV360,Freshwater ecotoxicity (organics),Electricity supply,1.3205089644807462
+EV360,Freshwater ecotoxicity (organics),Non-exhaust emissions,0.0
+EV360,Freshwater ecotoxicity (organics),Vehicle Production and EoL,0.010635608463097584
+EV360,"Resource use, fossils",Electricity supply,209.59144919810458
+EV360,"Resource use, fossils",Non-exhaust emissions,0.0
+EV360,"Resource use, fossils",Vehicle Production and EoL,0.2220924107225691
+EV360,"Eutrophication, freshwater",Electricity supply,0.0077548427168211065
+EV360,"Eutrophication, freshwater",Non-exhaust emissions,0.0
+EV360,"Eutrophication, freshwater",Vehicle Production and EoL,1.1757220455735863e-05
+EV360,"Eutrophication, marine",Electricity supply,0.013934021952672796
+EV360,"Eutrophication, marine",Non-exhaust emissions,1.912632316687701e-08
+EV360,"Eutrophication, marine",Vehicle Production and EoL,2.504552573799791e-05
+EV360,"Eutrophication, terrestrial",Electricity supply,0.135947138428645
+EV360,"Eutrophication, terrestrial",Non-exhaust emissions,3.794644537043419e-08
+EV360,"Eutrophication, terrestrial",Vehicle Production and EoL,0.0002343272700199207
+EV360,"Human toxicity, cancer effects",Electricity supply,2.5050284082999322e-09
+EV360,"Human toxicity, cancer effects",Non-exhaust emissions,2.521694414941784e-13
+EV360,"Human toxicity, cancer effects",Vehicle Production and EoL,1.2626589652040196e-11
+EV360,"Human toxicity, cancer effects (inorganics)",Electricity supply,1.2790726597609041e-09
+EV360,"Human toxicity, cancer effects (inorganics)",Non-exhaust emissions,2.521694414941784e-13
+EV360,"Human toxicity, cancer effects (inorganics)",Vehicle Production and EoL,9.859219700715034e-12
+EV360,"Human toxicity, cancer effects (organics)",Electricity supply,1.225955748539028e-09
+EV360,"Human toxicity, cancer effects (organics)",Non-exhaust emissions,0.0
+EV360,"Human toxicity, cancer effects (organics)",Vehicle Production and EoL,2.7673699513251637e-12
+EV360,"Human toxicity, non-cancer effects",Electricity supply,8.369440970613435e-08
+EV360,"Human toxicity, non-cancer effects",Non-exhaust emissions,1.0532854390232771e-10
+EV360,"Human toxicity, non-cancer effects",Vehicle Production and EoL,9.285709714386654e-10
+EV360,"Human toxicity, non-cancer effects (inorganics)",Electricity supply,8.055922521605223e-08
+EV360,"Human toxicity, non-cancer effects (inorganics)",Non-exhaust emissions,1.0532854390232771e-10
+EV360,"Human toxicity, non-cancer effects (inorganics)",Vehicle Production and EoL,8.785152973034656e-10
+EV360,"Human toxicity, non-cancer effects (organics)",Electricity supply,3.135184490082113e-09
+EV360,"Human toxicity, non-cancer effects (organics)",Non-exhaust emissions,0.0
+EV360,"Human toxicity, non-cancer effects (organics)",Vehicle Production and EoL,5.0055674135066286e-11
+EV360,Ionising radiation,Electricity supply,1.629786632524468
+EV360,Ionising radiation,Non-exhaust emissions,0.0
+EV360,Ionising radiation,Vehicle Production and EoL,0.0014907700037266453
+EV360,Land use,Electricity supply,24.791273970836613
+EV360,Land use,Non-exhaust emissions,0.0
+EV360,Land use,Vehicle Production and EoL,0.08164374748798549
+EV360,"Resource use, minerals and metals",Electricity supply,1.9594716380038365e-05
+EV360,"Resource use, minerals and metals",Non-exhaust emissions,0.0
+EV360,"Resource use, minerals and metals",Vehicle Production and EoL,1.7575579097294042e-06
+EV360,Ozone depletion,Electricity supply,1.8742231828404735e-07
+EV360,Ozone depletion,Non-exhaust emissions,0.0
+EV360,Ozone depletion,Vehicle Production and EoL,1.6248187311611508e-09
+EV360,Particulate matter,Electricity supply,4.775385415208919e-07
+EV360,Particulate matter,Non-exhaust emissions,1.3173445827171171e-09
+EV360,Particulate matter,Vehicle Production and EoL,1.4346028146349764e-09
+EV360,Photochemical ozone formation,Electricity supply,0.047755646354496153
+EV360,Photochemical ozone formation,Non-exhaust emissions,2.756524962066954e-09
+EV360,Photochemical ozone formation,Vehicle Production and EoL,7.337426440912116e-05
+EV360,Water use,Electricity supply,5.06259822330893
+EV360,Water use,Non-exhaust emissions,0.0
+EV360,Water use,Vehicle Production and EoL,0.01689677322370171
+EV850,Acidification,Electricity supply,0.10282072797673143
+EV850,Acidification,Non-exhaust emissions,5.424209926155968e-08
+EV850,Acidification,Vehicle Production and EoL,0.0003469028875895884
+EV850,Climate change,Electricity supply,36.33940301501554
+EV850,Climate change,Non-exhaust emissions,0.0
+EV850,Climate change,Vehicle Production and EoL,0.06869962696461805
+EV850,Freshwater ecotoxicity,Electricity supply,35.39460790421524
+EV850,Freshwater ecotoxicity,Non-exhaust emissions,0.0034381811414480002
+EV850,Freshwater ecotoxicity,Vehicle Production and EoL,0.41541050450123534
+EV850,Freshwater ecotoxicity (inorganics),Electricity supply,33.79601372263525
+EV850,Freshwater ecotoxicity (inorganics),Non-exhaust emissions,0.0034381811414480002
+EV850,Freshwater ecotoxicity (inorganics),Vehicle Production and EoL,0.4008002115671276
+EV850,Freshwater ecotoxicity (organics),Electricity supply,1.598594181579902
+EV850,Freshwater ecotoxicity (organics),Non-exhaust emissions,0.0
+EV850,Freshwater ecotoxicity (organics),Vehicle Production and EoL,0.014610292934107805
+EV850,"Resource use, fossils",Electricity supply,253.7267827042583
+EV850,"Resource use, fossils",Non-exhaust emissions,0.0
+EV850,"Resource use, fossils",Vehicle Production and EoL,0.44549408107654886
+EV850,"Eutrophication, freshwater",Electricity supply,0.009388112034129372
+EV850,"Eutrophication, freshwater",Non-exhaust emissions,0.0
+EV850,"Eutrophication, freshwater",Vehicle Production and EoL,2.170119717474838e-05
+EV850,"Eutrophication, marine",Electricity supply,0.01686850494859698
+EV850,"Eutrophication, marine",Non-exhaust emissions,2.221092260599951e-08
+EV850,"Eutrophication, marine",Vehicle Production and EoL,4.897098998658284e-05
+EV850,"Eutrophication, terrestrial",Electricity supply,0.16457734701174107
+EV850,"Eutrophication, terrestrial",Non-exhaust emissions,4.406626079274159e-08
+EV850,"Eutrophication, terrestrial",Vehicle Production and EoL,0.00048412814408537325
+EV850,"Human toxicity, cancer effects",Electricity supply,3.0325502926162628e-09
+EV850,"Human toxicity, cancer effects",Non-exhaust emissions,2.928380837666878e-13
+EV850,"Human toxicity, cancer effects",Vehicle Production and EoL,1.7925577818228766e-11
+EV850,"Human toxicity, cancer effects (inorganics)",Electricity supply,1.548436502845891e-09
+EV850,"Human toxicity, cancer effects (inorganics)",Non-exhaust emissions,2.928380837666878e-13
+EV850,"Human toxicity, cancer effects (inorganics)",Vehicle Production and EoL,1.79017338160461e-11
+EV850,"Human toxicity, cancer effects (organics)",Electricity supply,1.4841137897703723e-09
+EV850,"Human toxicity, cancer effects (organics)",Non-exhaust emissions,0.0
+EV850,"Human toxicity, cancer effects (organics)",Vehicle Production and EoL,2.3844002254798044e-14
+EV850,"Human toxicity, non-cancer effects",Electricity supply,1.0132078057107293e-07
+EV850,"Human toxicity, non-cancer effects",Non-exhaust emissions,1.223154120205683e-10
+EV850,"Human toxicity, non-cancer effects",Vehicle Production and EoL,1.6641229006505802e-09
+EV850,"Human toxicity, non-cancer effects (inorganics)",Electricity supply,9.752535662476489e-08
+EV850,"Human toxicity, non-cancer effects (inorganics)",Non-exhaust emissions,1.223154120205683e-10
+EV850,"Human toxicity, non-cancer effects (inorganics)",Vehicle Production and EoL,1.5760378126392602e-09
+EV850,"Human toxicity, non-cancer effects (organics)",Electricity supply,3.795423946308038e-09
+EV850,"Human toxicity, non-cancer effects (organics)",Non-exhaust emissions,0.0
+EV850,"Human toxicity, non-cancer effects (organics)",Vehicle Production and EoL,8.808508801116506e-11
+EV850,Ionising radiation,Electricity supply,1.9727280666689462
+EV850,Ionising radiation,Non-exhaust emissions,0.0
+EV850,Ionising radiation,Vehicle Production and EoL,0.003137919956928738
+EV850,Land use,Electricity supply,30.013661769967584
+EV850,Land use,Non-exhaust emissions,0.0
+EV850,Land use,Vehicle Production and EoL,0.15229072490095558
+EV850,"Resource use, minerals and metals",Electricity supply,2.3720750170892815e-05
+EV850,"Resource use, minerals and metals",Non-exhaust emissions,0.0
+EV850,"Resource use, minerals and metals",Vehicle Production and EoL,3.512120024889913e-06
+EV850,Ozone depletion,Electricity supply,2.268977906561071e-07
+EV850,Ozone depletion,Non-exhaust emissions,0.0
+EV850,Ozone depletion,Vehicle Production and EoL,4.216697001713703e-09
+EV850,Particulate matter,Electricity supply,5.780887708780683e-07
+EV850,Particulate matter,Non-exhaust emissions,1.5297993990634482e-09
+EV850,Particulate matter,Vehicle Production and EoL,2.9718700032353796e-09
+EV850,Photochemical ozone formation,Electricity supply,0.057812699782028694
+EV850,Photochemical ozone formation,Non-exhaust emissions,3.2010835991168654e-09
+EV850,Photochemical ozone formation,Vehicle Production and EoL,0.000148494470545415
+EV850,Water use,Electricity supply,6.127542036938187
+EV850,Water use,Non-exhaust emissions,0.0
+EV850,Water use,Vehicle Production and EoL,0.040129118249974914
+ICE,Acidification,Fuel production,0.036604247255039
+ICE,Acidification,Exhaust emissions,0.006979484297139629
+ICE,Acidification,Non-exhaust emissions,4.4397107409849215e-08
+ICE,Acidification,Vehicle Production and EoL,8.346180719251966e-05
+ICE,Climate change,Fuel production,15.149561062783622
+ICE,Climate change,Exhaust emissions,39.889365745045254
+ICE,Climate change,Non-exhaust emissions,0.0
+ICE,Climate change,Vehicle Production and EoL,0.01601656629935051
+ICE,Freshwater ecotoxicity,Fuel production,48.95357153442765
+ICE,Freshwater ecotoxicity,Exhaust emissions,0.056140490866950006
+ICE,Freshwater ecotoxicity,Non-exhaust emissions,0.0028141479886560003
+ICE,Freshwater ecotoxicity,Vehicle Production and EoL,0.09602901068011711
+ICE,Freshwater ecotoxicity (inorganics),Fuel production,45.635174971786235
+ICE,Freshwater ecotoxicity (inorganics),Exhaust emissions,0.030979518331300006
+ICE,Freshwater ecotoxicity (inorganics),Non-exhaust emissions,0.0028141479886560003
+ICE,Freshwater ecotoxicity (inorganics),Vehicle Production and EoL,0.08829133061983277
+ICE,Freshwater ecotoxicity (organics),Fuel production,3.31839656264136
+ICE,Freshwater ecotoxicity (organics),Exhaust emissions,0.025160972535650004
+ICE,Freshwater ecotoxicity (organics),Non-exhaust emissions,0.0
+ICE,Freshwater ecotoxicity (organics),Vehicle Production and EoL,0.007737680060284343
+ICE,"Resource use, fossils",Fuel production,367.54559588271604
+ICE,"Resource use, fossils",Exhaust emissions,0.0
+ICE,"Resource use, fossils",Non-exhaust emissions,0.0
+ICE,"Resource use, fossils",Vehicle Production and EoL,0.10834366698907469
+ICE,"Eutrophication, freshwater",Fuel production,0.001509499133843935
+ICE,"Eutrophication, freshwater",Exhaust emissions,0.0
+ICE,"Eutrophication, freshwater",Non-exhaust emissions,0.0
+ICE,"Eutrophication, freshwater",Vehicle Production and EoL,6.5208874800121964e-06
+ICE,"Eutrophication, marine",Fuel production,0.006535233443526137
+ICE,"Eutrophication, marine",Exhaust emissions,0.0034993538569692765
+ICE,"Eutrophication, marine",Non-exhaust emissions,1.817961887288717e-08
+ICE,"Eutrophication, marine",Vehicle Production and EoL,1.0434355839242046e-05
+ICE,"Eutrophication, terrestrial",Fuel production,0.06758151199104201
+ICE,"Eutrophication, terrestrial",Exhaust emissions,0.039122165984125004
+ICE,"Eutrophication, terrestrial",Non-exhaust emissions,3.6068192602549e-08
+ICE,"Eutrophication, terrestrial",Vehicle Production and EoL,0.00011248671205680964
+ICE,"Human toxicity, cancer effects",Fuel production,1.1646827939790109e-09
+ICE,"Human toxicity, cancer effects",Exhaust emissions,6.688941102981478e-10
+ICE,"Human toxicity, cancer effects",Non-exhaust emissions,2.396876936842899e-13
+ICE,"Human toxicity, cancer effects",Vehicle Production and EoL,1.0128256191628756e-11
+ICE,"Human toxicity, cancer effects (inorganics)",Fuel production,6.447211107054169e-10
+ICE,"Human toxicity, cancer effects (inorganics)",Exhaust emissions,4.217127943199371e-11
+ICE,"Human toxicity, cancer effects (inorganics)",Non-exhaust emissions,2.396876936842899e-13
+ICE,"Human toxicity, cancer effects (inorganics)",Vehicle Production and EoL,5.321452563954701e-12
+ICE,"Human toxicity, cancer effects (organics)",Fuel production,5.199616832735938e-10
+ICE,"Human toxicity, cancer effects (organics)",Exhaust emissions,6.267228308661543e-10
+ICE,"Human toxicity, cancer effects (organics)",Non-exhaust emissions,0.0
+ICE,"Human toxicity, cancer effects (organics)",Vehicle Production and EoL,4.806803627674055e-12
+ICE,"Human toxicity, non-cancer effects",Fuel production,3.7168164510328574e-08
+ICE,"Human toxicity, non-cancer effects",Exhaust emissions,1.3400973968379815e-08
+ICE,"Human toxicity, non-cancer effects",Non-exhaust emissions,1.001150483848462e-10
+ICE,"Human toxicity, non-cancer effects",Vehicle Production and EoL,5.110090940943994e-10
+ICE,"Human toxicity, non-cancer effects (inorganics)",Fuel production,3.1910839573781156e-08
+ICE,"Human toxicity, non-cancer effects (inorganics)",Exhaust emissions,6.111201263848433e-09
+ICE,"Human toxicity, non-cancer effects (inorganics)",Non-exhaust emissions,1.001150483848462e-10
+ICE,"Human toxicity, non-cancer effects (inorganics)",Vehicle Production and EoL,4.840232870228243e-10
+ICE,"Human toxicity, non-cancer effects (organics)",Fuel production,5.257324936547413e-09
+ICE,"Human toxicity, non-cancer effects (organics)",Exhaust emissions,7.289772704531382e-09
+ICE,"Human toxicity, non-cancer effects (organics)",Non-exhaust emissions,0.0
+ICE,"Human toxicity, non-cancer effects (organics)",Vehicle Production and EoL,2.6985807071575068e-11
+ICE,Ionising radiation,Fuel production,0.088626538000193
+ICE,Ionising radiation,Exhaust emissions,0.0
+ICE,Ionising radiation,Non-exhaust emissions,0.0
+ICE,Ionising radiation,Vehicle Production and EoL,0.0005735099389973598
+ICE,Land use,Fuel production,25.49231369316628
+ICE,Land use,Exhaust emissions,0.0
+ICE,Land use,Non-exhaust emissions,0.0
+ICE,Land use,Vehicle Production and EoL,0.04224260103845942
+ICE,"Resource use, minerals and metals",Fuel production,7.307035150583477e-06
+ICE,"Resource use, minerals and metals",Exhaust emissions,0.0
+ICE,"Resource use, minerals and metals",Non-exhaust emissions,0.0
+ICE,"Resource use, minerals and metals",Vehicle Production and EoL,7.701916645872271e-07
+ICE,Ozone depletion,Fuel production,4.154140739297908e-07
+ICE,Ozone depletion,Exhaust emissions,0.0
+ICE,Ozone depletion,Non-exhaust emissions,0.0
+ICE,Ozone depletion,Vehicle Production and EoL,1.2633854181615448e-10
+ICE,Particulate matter,Fuel production,2.7079822802559235e-07
+ICE,Particulate matter,Exhaust emissions,3.589999089174258e-08
+ICE,Particulate matter,Non-exhaust emissions,1.252139340200185e-09
+ICE,Particulate matter,Vehicle Production and EoL,6.479532832894363e-10
+ICE,Photochemical ozone formation,Fuel production,0.058603246945083
+ICE,Photochemical ozone formation,Exhaust emissions,0.010346772041639928
+ICE,Photochemical ozone formation,Non-exhaust emissions,2.620083928741396e-09
+ICE,Photochemical ozone formation,Vehicle Production and EoL,3.678830557436582e-05
+ICE,Water use,Fuel production,0.623051079713348
+ICE,Water use,Exhaust emissions,0.0
+ICE,Water use,Non-exhaust emissions,0.0
+ICE,Water use,Vehicle Production and EoL,0.003914585906328485

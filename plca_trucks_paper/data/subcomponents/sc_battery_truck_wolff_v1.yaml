@@ -1,0 +1,185 @@
+code: sc_battery_truck_wolff_v1
+name: battery for truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: battery for truck (Wolff)
+comment: '7.02016 kg needed per kwh
+
+
+  Taken from Wolff and also Li-Dai directly.'
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.2516513787526508
+  input_name: market for NMC111 oxide
+  input_unit: kilogram
+  input_location: CN
+  input_reference_product: NMC111 oxide
+- type: technosphere
+  input_db: bg
+  amount: 0.14049329501438154
+  input_name: market for synthetic graphite, battery grade
+  input_unit: kilogram
+  input_location: CN
+  input_reference_product: synthetic graphite, battery grade
+- type: technosphere
+  input_db: bg
+  amount: 0.016970685671426317
+  input_name: market for carbon black
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: carbon black
+- type: technosphere
+  input_db: bg
+  amount: 0.02151659073729358
+  input_name: market for polyvinylidene fluoride
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: polyvinylidene fluoride
+- type: technosphere
+  input_db: bg
+  amount: 0.114188668122606
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.05939747107339739
+  input_name: market for aluminium, wrought alloy
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium, wrought alloy
+- type: technosphere
+  input_db: bg
+  amount: 0.016122130020833413
+  input_name: market for lithium hexafluorophosphate
+  input_unit: kilogram
+  input_location: CN
+  input_reference_product: lithium hexafluorophosphate
+- type: technosphere
+  input_db: bg
+  amount: 0.04503313469505456
+  input_name: market for ethylene carbonate
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: ethylene carbonate
+- type: technosphere
+  input_db: bg
+  amount: 0.04503313469505456
+  input_name: market for dimethyl carbonate
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: dimethyl carbonate
+- type: technosphere
+  input_db: bg
+  amount: 0.011031081010897151
+  input_name: market for polypropylene, granulate
+  input_unit: kilogram
+  input_location: CN
+  input_reference_product: polypropylene, granulate
+- type: technosphere
+  input_db: bg
+  amount: 0.003636809520780154
+  input_name: market for polyethylene, high density, granulate
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: polyethylene, high density, granulate
+- type: technosphere
+  input_db: bg
+  amount: 0.0020607780085827618
+  input_name: market for polyethylene terephthalate, granulate, amorphous, recycled
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: polyethylene terephthalate, granulate, amorphous, recycled
+- type: technosphere
+  input_db: bg
+  amount: 0.0026062068462729114
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.04376108467662337
+  input_name: market for aluminium, wrought alloy
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium, wrought alloy
+- type: technosphere
+  input_db: bg
+  amount: 0.0006666510734891357
+  input_name: market for tube insulation, elastomere
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: tube insulation, elastomere
+- type: technosphere
+  input_db: bg
+  amount: 0.0
+  input_name: market for electronic component, active, unspecified
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: electronic component, active, unspecified
+- type: technosphere
+  input_db: bg
+  amount: 0.0005455712845007243
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.1353415636631405
+  input_name: market for aluminium, wrought alloy
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium, wrought alloy
+- type: technosphere
+  input_db: bg
+  amount: 0.006182191578937711
+  input_name: market for steel, low-alloyed
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed
+- type: technosphere
+  input_db: bg
+  amount: 0.004182238358470304
+  input_name: market for tube insulation, elastomere
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: tube insulation, elastomere
+- type: technosphere
+  input_db: bg
+  amount: 0.02151659073729358
+  input_name: market for water, deionised
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: water, deionised
+- type: technosphere
+  input_db: bg
+  amount: 0.02151659073729358
+  input_name: market for ethylene glycol
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: ethylene glycol
+- type: technosphere
+  input_db: bg
+  amount: 0.0
+  input_name: market for electronic component, active, unspecified
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: electronic component, active, unspecified
+- type: technosphere
+  input_db: bg
+  amount: 8.554643209057701
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: CN
+  input_reference_product: electricity, medium voltage
+- type: technosphere
+  input_db: bg
+  amount: 0.0365461537210198
+  input_name: market for electronic component, passive, unspecified
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: electronic component, passive, unspecified

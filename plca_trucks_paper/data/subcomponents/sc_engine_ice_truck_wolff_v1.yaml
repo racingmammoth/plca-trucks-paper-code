@@ -1,0 +1,56 @@
+code: sc_engine_ice_truck_wolff_v1
+name: engine for ICE truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: engine for ICE truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.3
+  input_name: market for steel, low-alloyed
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed
+- type: technosphere
+  input_db: bg
+  amount: 0.45
+  input_name: market for cast iron
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: cast iron
+- type: technosphere
+  input_db: bg
+  amount: 0.045
+  input_name: market for synthetic rubber
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: synthetic rubber
+- type: technosphere
+  input_db: bg
+  amount: 0.15
+  input_name: market for aluminium, cast alloy
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium, cast alloy
+- type: technosphere
+  input_db: bg
+  amount: 0.045
+  input_name: market for polypropylene, granulate
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: polypropylene, granulate
+- type: technosphere
+  input_db: bg
+  amount: 0.01
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.7117631578947368
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage
