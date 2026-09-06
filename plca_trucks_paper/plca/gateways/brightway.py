@@ -159,16 +159,27 @@ def chunks(lst, n):
         yield lst[i:i+n]
 
 
+def _get_ordinal_suffix(n: int) -> str:
+    """Return the proper ordinal suffix for a number (1st, 2nd, 3rd, 4th, etc.)."""
+    if 10 <= n % 100 <= 20:
+        suffix = "th"
+    else:
+        suffix = {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+    return suffix
+
+
 def run_nodes_all_methods_multilca(fg_db: str, node_codes: list[str], methods, node_chunk=300, method_chunk=4):
     run_time = time.time()
-    print(f"  -     Running multiLCA on {len(node_codes)} nodes, split into {np.floor(len(methods) / method_chunk)} method-chunks.")
+    num_method_chunks = (len(methods) + method_chunk - 1) // method_chunk  # Ceiling division
+    print(f"  -     Running multiLCA on {len(node_codes)} nodes, split into {num_method_chunks} method-chunks.")
     db = bd.Database(fg_db)
     all_out = {}
 
     method_chunk_idx = 0
     for m_chunk in chunks(methods, method_chunk):
         method_chunk_idx += 1
-        print(f"  -         Beginning {method_chunk_idx}-th method-chunk.")
+        suffix = _get_ordinal_suffix(method_chunk_idx)
+        print(f"  -         Beginning {method_chunk_idx}{suffix} method-chunk.")
         impact_categories = [tuple(m) for m in m_chunk]
         method_config = bc.MethodConfig(impact_categories=impact_categories)
         method_config_dict = {"impact_categories": impact_categories}
@@ -177,6 +188,7 @@ def run_nodes_all_methods_multilca(fg_db: str, node_codes: list[str], methods, n
         for m in m_chunk:
             all_out.setdefault(" - ".join(m), {})
 
+        method_chunk_start = time.time()
         node_chunk_idx = 0
         for n_chunk in chunks(node_codes, node_chunk):
             node_chunk_idx += 1
@@ -194,8 +206,11 @@ def run_nodes_all_methods_multilca(fg_db: str, node_codes: list[str], methods, n
                 for code in n_chunk:
                     all_out[mk][code] = float(mlca.scores[(m, code)])
 
-            print(f"  -             Finished {node_chunk_idx * node_chunk}/{len(node_codes)} nodes in this method-chunk in {time.time() - run_time} seconds.")
-        print(f"  -         Finished {method_chunk_idx * method_chunk}/{len(methods)} methods in {time.time() - run_time} seconds.")
+            nodes_done = node_chunk_idx * node_chunk
+            print(f"  -             Finished {nodes_done}/{len(node_codes)} nodes in this method-chunk in {time.time() - method_chunk_start:.2f} seconds.")
+        methods_done = method_chunk_idx * method_chunk
+        print(f"  -         Finished {methods_done}/{len(methods)} methods in this chunk in {time.time() - method_chunk_start:.2f} seconds.")
 
-    print(f"  -     Finished running multiLCA in {time.time() - run_time} seconds.")
+    total_time = time.time() - run_time
+    print(f"  -     Finished running multiLCA in {total_time:.2f} seconds.")
     return all_out
