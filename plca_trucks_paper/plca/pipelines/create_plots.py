@@ -31,9 +31,11 @@ Author: Raoul Nicolodi
 Date: 2025
 """
 
+import argparse
 import numpy as np
 import pandas as pd
 from pathlib import Path
+from datetime import datetime
 
 from country_map_plotter import (
     get_diff_data_for_category,
@@ -49,8 +51,23 @@ from legend_plotter import plot_colorbar_only
 # CONFIGURATION - EDIT THESE FOR YOUR STUDY
 # =============================================================================
 
-# Study run configuration
-PROSP_RUN_NAME = "prospective/2026-05-29_21_39_58"
+# Parse command line arguments
+parser = argparse.ArgumentParser(description='Create country-level world maps')
+parser.add_argument('--run-dir', type=str, action='append', default=[],
+                    help='Path to run directories (can be specified multiple times)')
+args = parser.parse_args()
+
+if not args.run_dir:
+    raise ValueError("At least one --run-dir must be provided")
+
+# For create_plots, we need the prospective run directory
+# Use the first provided directory
+PROSP_RUN_PATH = Path(args.run_dir[0])
+if not PROSP_RUN_PATH.exists():
+    raise FileNotFoundError(f"Prospective run directory not found: {PROSP_RUN_PATH}")
+
+# Extract relative path for compatibility
+PROSP_RUN_NAME = f"prospective/{PROSP_RUN_PATH.name}"
 SCENARIO = "combo_large_lw_eu42"  # Scenario name in the results
 
 # Truck identifiers
@@ -108,7 +125,7 @@ def get_ice_values_for_category(
     """
     from country_map_plotter import load_results_long, CaseSpec, stage_values, ROLE_NAME
     
-    run_dir = Path(__file__).resolve().parent.parent.parent / "study_results" / run_name
+    run_dir = study_results_dir / run_name
     df = load_results_long(run_dir)
     
     all_ice = []

@@ -1,7 +1,9 @@
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
+from datetime import datetime
 from typing import List, Dict, Tuple
 
 import math
@@ -13,13 +15,30 @@ YEAR = 2025
 SCENARIO = "baseline"
 COUNTRIES = ["NO", "DE", "PL"]
 
-# Run folders (edit these!)
-RUN_DIR = Path(__file__).resolve().parent.parent / "study_results" / "sensitivity"
-RUN_A = RUN_DIR / "2026-08-04_05_56_00"  # baseline + battery + usage
-RUN_B = RUN_DIR / "2026-08-04_05_57_31"  # low lifetime
-RUN_C = RUN_DIR / "2026-08-04_05_57_01"  # high lifetime
-RUN_D = RUN_DIR / "2026-08-04_05_58_29"  # mintemp
-RUN_E = RUN_DIR / "2026-08-04_05_57_59"  # maxtemp
+# Parse command line arguments
+parser = argparse.ArgumentParser(description='Generate sensitivity analysis panels')
+parser.add_argument('--run-dir', type=str, action='append', default=[],
+                    help='Path to sensitivity run directories (can be specified multiple times)')
+args = parser.parse_args()
+
+if len(args.run_dir) < 5:
+    raise ValueError(f"sens_analysis.py requires at least 5 --run-dir arguments, got {len(args.run_dir)}")
+
+# Assign provided run directories to RUN_A through RUN_E
+# Order: most recent first (as provided by master script)
+RUN_A = Path(args.run_dir[0])
+RUN_B = Path(args.run_dir[1])
+RUN_C = Path(args.run_dir[2])
+RUN_D = Path(args.run_dir[3])
+RUN_E = Path(args.run_dir[4])
+
+# Verify all exist
+for i, run_path in enumerate([RUN_A, RUN_B, RUN_C, RUN_D, RUN_E], 1):
+    if not run_path.exists():
+        raise FileNotFoundError(f"Run directory {i} not found: {run_path}")
+
+# RUN_DIR is the parent directory of RUN_A (for compatibility)
+RUN_DIR = RUN_A.parent
 
 C_BASELINE      = "Baseline"
 C_GRID_NO       = "Norway"

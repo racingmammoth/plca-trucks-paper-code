@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
+from datetime import datetime
 import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
@@ -26,7 +28,33 @@ SCENARIO_MAP = {
     "Combined": "combo_large_lw_eu42",
 }
 
-OUT_DIR = Path(__file__).resolve().parent.parent / "study_results"
+# Parse command line arguments
+parser = argparse.ArgumentParser(description='Generate improvements figure')
+parser.add_argument('--run-dir', type=str, action='append', default=[],
+                    help='Path to run directories - needs base_year and prospective')
+args = parser.parse_args()
+
+if len(args.run_dir) < 2:
+    raise ValueError(f"improvements.py requires exactly 2 --run-dir arguments (base_year and prospective), got {len(args.run_dir)}")
+
+# First argument is base_year run, second is prospective run
+baseline_run_path = Path(args.run_dir[0])
+pros_run_path = Path(args.run_dir[1])
+
+if not baseline_run_path.exists():
+    raise FileNotFoundError(f"Base year run directory not found: {baseline_run_path}")
+if not pros_run_path.exists():
+    raise FileNotFoundError(f"Prospective run directory not found: {pros_run_path}")
+
+# Extract relative paths for compatibility with existing function signatures
+baseline_run_dir = f"base_year/{baseline_run_path.name}"
+pros_run_dir = f"prospective/{pros_run_path.name}"
+
+# Year is SSP2 scenario year (2025), NOT extracted from directory name
+baseline_true_year = 2022
+
+# OUT_DIR needs to be the parent of baseline_run_path for path resolution in _read_timeseries_inputs
+OUT_DIR = baseline_run_path.parent.parent
 
 # TODO this should be a function common to multiple scripts -> move to utils.py or similar
 def _load_results_long(run_dir: Path) -> pd.DataFrame:
@@ -254,7 +282,7 @@ def _plot_prospective(df):
     # Give the legend some room on top
     plt.tight_layout(rect=[0, 0, 1, 0.88])
     plt.subplots_adjust(left=0.15, right=0.95, top=0.75, bottom=0.15)
-    fig.savefig(Path(__file__).resolve().parent / "Plots" / "improvements.png", dpi=1200, bbox_inches='tight', pad_inches=0.1))
+    fig.savefig(Path(__file__).resolve().parent / "Plots" / "improvements.png", dpi=1200, bbox_inches='tight', pad_inches=0.1)
     plt.close(fig)
 
 
@@ -317,8 +345,9 @@ def create_plot_and_latex_formatted_table(baseline_run_dir: str,
 
 
 if __name__ == "__main__":
-    create_plot_and_latex_formatted_table(baseline_run_dir="base_year/2026-05-29_17_48_08",
-                                          pros_run_dir="prospective/2026-05-29_18_54_47",
-                                          baseline_true_year=2022,
-                                          lcia_method="ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100)"
-                                          )
+    create_plot_and_latex_formatted_table(
+        baseline_run_dir=baseline_run_dir,
+        pros_run_dir=pros_run_dir,
+        baseline_true_year=baseline_true_year,
+        lcia_method="ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100)"
+    )

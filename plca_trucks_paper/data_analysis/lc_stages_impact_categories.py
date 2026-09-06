@@ -1,6 +1,8 @@
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
+from datetime import datetime
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -10,9 +12,22 @@ import json
 #### CONSTANTS ####
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-OUT_DIR = BASE_DIR / "study_results"
 PAPER_PLOTS_DIR = BASE_DIR / "Plots"
 PAPER_TABLES_DIR = BASE_DIR / "tables"
+
+# Parse command line arguments
+parser = argparse.ArgumentParser(description='Generate life cycle stages impact categories plots and tables')
+parser.add_argument('--run-dir', type=str, action='append', default=[],
+                    help='Path to run directories (can be specified multiple times)')
+args = parser.parse_args()
+
+if not args.run_dir:
+    raise ValueError("At least one --run-dir must be provided")
+
+# Use the first run directory (for scripts that need just one)
+RUN_DIR = Path(args.run_dir[0])
+if not RUN_DIR.exists():
+    raise FileNotFoundError(f"Run directory not found: {RUN_DIR}")
 
 # TODO: Centralize impact category dictionaries - currently duplicated in:
 # - lc_stages_impact_categories.py
@@ -990,18 +1005,8 @@ def make_impact_category_plot(run_dir: Path, year: int, scenario: str):
 
 
 if __name__ == "__main__":
-    # Manually specify the results directory for reproducibility
-    # Update this path when running with new data
-    RUN_DIR = BASE_DIR / "study_results" / "base_year" / "2026-05-24_17_47_16" / "2026-05-24_17_47_16"
-    
-    # Fallback: if the above path doesn't exist, try the old location
-    if not RUN_DIR.exists():
-        raise FileNotFoundError(
-            f"Results not found at {RUN_DIR}. "
-            "Update RUN_DIR path or run 'python ../run.py base-year' first."
-        )
-    
-    YEAR = 2025 # TODO is actually 2022, technical glitch in the result dir leads to 2025!
+    # RUN_DIR is provided via --run-dir argument
+    YEAR = 2025  # SSP2 scenario year - NOT the run timestamp
     SCENARIO = "baseline"
 
     # Generate Figure 3 (selected 6 categories)

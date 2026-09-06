@@ -12,24 +12,34 @@ Outputs:
 
 from __future__ import annotations
 
+import argparse
 import json
 from pathlib import Path
+from datetime import datetime
 
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+
 # ============================== CONFIGURATION ==============================
 
 # Directory that contains one pLCA run output
 BASE_DIR = Path(__file__).resolve().parent.parent
-RUN_DIR = BASE_DIR / "study_results" / "base_year" / "2026-05-24_17_47_16" / "2026-05-24_17_47_16"
 
-# Fallback
+# Parse command line arguments
+parser = argparse.ArgumentParser(description='Generate geographical variation figures and tables')
+parser.add_argument('--run-dir', type=str, action='append', default=[],
+                    help='Path to run directories (can be specified multiple times)')
+args = parser.parse_args()
+
+if not args.run_dir:
+    raise ValueError("At least one --run-dir must be provided")
+
+# Use the first run directory (for scripts that need just one)
+RUN_DIR = Path(args.run_dir[0])
 if not RUN_DIR.exists():
-    RUN_DIR = BASE_DIR / "study_results_fixed_emissions" / "2026-03-19_22_08_39"
-    if not RUN_DIR.exists():
-        raise FileNotFoundError(f"Results not found at {RUN_DIR}")
+    raise FileNotFoundError(f"Run directory not found: {RUN_DIR}")
 
 YEAR = 2025
 SCENARIO = "baseline"

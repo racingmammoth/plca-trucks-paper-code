@@ -4,7 +4,9 @@
 
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
+from datetime import datetime
 
 import numpy as np
 import matplotlib.pyplot as plt
@@ -13,7 +15,24 @@ import json
 
 #### CONSTANTS ####
 
-OUT_DIR = Path(__file__).resolve().parent.parent / "study_results_fixed_emissions"
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# Parse command line arguments
+parser = argparse.ArgumentParser(description='Generate compact life cycle stages impact categories plot')
+parser.add_argument('--run-dir', type=str, action='append', default=[],
+                    help='Path to run directories (can be specified multiple times)')
+args = parser.parse_args()
+
+if not args.run_dir:
+    raise ValueError("At least one --run-dir must be provided")
+
+# Use the first run directory (for scripts that need just one)
+RUN_DIR = Path(args.run_dir[0])
+if not RUN_DIR.exists():
+    raise FileNotFoundError(f"Run directory not found: {RUN_DIR}")
+
+YEAR = 2025  # SSP2 scenario year - NOT the run timestamp
+SCENARIO = "baseline"
 
 IMPACT_CATEGORY_IMPACT_MAP = {
     "ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100)": "Climate change",
@@ -692,7 +711,7 @@ def make_impact_category_plot(run_dir: Path, year: int, scenario: str):
 
 if __name__ == "__main__":
     make_impact_category_plot(
-        run_dir=OUT_DIR / "2026-03-19_22_08_39",
-        year=2025,
-        scenario="baseline",
+        run_dir=RUN_DIR,
+        year=YEAR,
+        scenario=SCENARIO,
     )
