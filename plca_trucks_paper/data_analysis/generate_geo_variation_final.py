@@ -54,7 +54,7 @@ ARCHETYPAL_COUNTRIES = ["PL", "FR", "DE", "SE", "ES", "NO"]
 INCLUDE_EV_AVG = True
 
 # Output directories
-PLOTS_DIR = BASE_DIR / "plots"
+PLOTS_DIR = BASE_DIR / "Plots"
 PAPER_TABLES_DIR = BASE_DIR / "tables"
 
 # Categories to include in main figure (4 selected)

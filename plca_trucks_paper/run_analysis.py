@@ -66,7 +66,7 @@ ANALYSIS_SCRIPTS = [
         "name": "Improvements",
         "script": "data_analysis/improvements.py",
         "outputs": ["improvements.png"],
-        "required_configs": {"base_year": 1, "prospective": 1},  # Needs latest from both
+        "required_configs": {"base_year": 1, "prospective": "all_scenarios"},  # Needs base_year + all_scenarios prospective
     },
     {
         "name": "Sensitivity Analysis",
@@ -86,6 +86,12 @@ ANALYSIS_SCRIPTS = [
         "script": "plca/pipelines/legend_plotter.py",
         "outputs": ["colorbar_climate_change.png", "colorbar_human_toxicity_nc.png", "colorbar_particulate_matter.png"],
         "required_configs": {},  # Needs no runs
+    },
+    {
+        "name": "Create Plots",
+        "script": "plca/pipelines/create_plots.py",
+        "outputs": [],  # Generates world map files
+        "required_configs": {"prospective": "combo_large_lw_eu42"},  # Needs the combo_large_lw_eu42 run
     },
 ]
 
@@ -372,8 +378,7 @@ def main():
     if latest_results:
         print_info(f"Using latest results: {latest_results}")
     else:
-        print_warning(f"No timestamped results found in {study_results_dir}")
-        print_info("Will use all available subdirectories")
+        print_info(f"Using all available subdirectories in {study_results_dir}")
         latest_results = study_results_dir
     
     # Find latest run for each config type
@@ -431,6 +436,23 @@ def main():
                 if run_path:
                     config_to_run[config_type] = [run_path]
                     print_info(f"Found {config_type}: {run_path}")
+                
+                # Also store all runs for this config type for special selection
+                all_runs_with_ts = []
+                for item in config_dir.iterdir():
+                    if item.is_dir():
+                        try:
+                            name = item.name
+                            if '_' in name or '-' in name:
+                                timestamp_str = name.replace('-', '').replace('_', '')[:14]
+                                timestamp = datetime.strptime(timestamp_str, '%Y%m%d%H%M%S')
+                                all_runs_with_ts.append((timestamp, item))
+                        except ValueError:
+                            continue
+                # Sort by timestamp (newest first)
+                all_runs_with_ts.sort(reverse=True, key=lambda x: x[0])
+                all_runs = [item for ts, item in all_runs_with_ts]
+                config_to_run[f"{config_type}_all"] = all_runs
         else:
             print_warning(f"No directory found for {config_type}")
     
@@ -473,6 +495,32 @@ def main():
                     elif count == 1:
                         # Pass the latest run for this config type
                         extra_args.extend(['--run-dir', str(config_to_run[config_type][0])])
+                    elif count == "combo_large_lw_eu42":
+                        # For create_plots.py: pass the run containing combo_large_lw_eu42
+                        # This is the newest prospective run (2026-09-07_02_49_19) with 6 LCIA methods
+                        all_prospective = config_to_run.get("prospective_all", [])
+                        if len(all_prospective) >= 1:
+                            # Pass the newest (index 0) which has combo_large_lw_eu42 with 6 LCIA methods
+                            extra_args.extend(['--run-dir', str(all_prospective[0])])
+                            print_info(f"  Using combo_large_lw_eu42 run: {all_prospective[0]}")
+                        else:
+                            print_warning(f"  Not enough prospective runs for combo_large_lw_eu42, using latest")
+                            extra_args.extend(['--run-dir', str(config_to_run[config_type][0])])
+                    elif count == "all_scenarios":
+                        # For improvements.py: pass the run containing all scenarios
+                        # This is the second newest prospective run (2026-09-07_00_46_56) which has all scenarios
+                        all_prospective = config_to_run.get("prospective_all", [])
+                        if len(all_prospective) >= 2:
+                            # For improvements.py, we need base_year + prospective
+                            # The prospective should be the one with all scenarios (2026-09-07_00_46_56)
+                            # This is index 1 in the timestamp-sorted list
+                            extra_args.extend(['--run-dir', str(all_prospective[1])])
+                            print_info(f"  Using all_scenarios run: {all_prospective[1]}")
+                        elif len(all_prospective) == 1:
+                            extra_args.extend(['--run-dir', str(all_prospective[0])])
+                            print_info(f"  Using all_scenarios run: {all_prospective[0]}")
+                        else:
+                            extra_args.extend(['--run-dir', str(config_to_run[config_type][0])])
         
         success, message = run_script(
             script_path,

@@ -41,8 +41,8 @@ ARCHETYPAL_COUNTRIES = ["PL", "FR", "DE", "SE", "ES", "NO"]
 # Add an "AVG" pseudo-country = mean across all non-GLO countries
 INCLUDE_EV_AVG = True
 
-# Where to write figures (created if missing)
-FIG_DIR = Path(__file__).resolve().parent / "Plots" / "fig_geo_variation_all_categories"
+# Where to write figures (created if missing) - use root-level Plots/ for consistency
+FIG_DIR = Path(__file__).resolve().parent.parent / "Plots" / "fig_geo_variation_all_categories"
 
 # ======================================================================
 

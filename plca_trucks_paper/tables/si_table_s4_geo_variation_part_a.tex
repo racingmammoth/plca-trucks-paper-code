@@ -1,0 +1,54 @@
+% Requires: \usepackage{booktabs}
+% Requires: \usepackage{siunitx}
+\begin{table*}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\sisetup{detect-all,group-digits=false}
+\caption{Geographical variation of life-cycle impacts by EF v3.1 category and country, per tkm.\newline Categories: see Table \ref{tab:si_lifecycle_stagesa} for definitions.\newline Countries: PL (Poland), FR (France), DE (Germany), SE (Sweden), ES (Spain), NO (Norway), AVG (arithmetic mean across all countries globally).}\label{tab:si_geo_variationa}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Category & Truck & PL & FR & DE & SE & ES & NO & AVG \\
+\midrule
+CC & EV360 & \num{0.154} & \num{0.0511} & \num{0.0991} & \num{0.0403} & \num{0.0682} & \num{0.0402} & \num{0.105} \\
+ & EV850 & \num{0.199} & \num{0.0739} & \num{0.133} & \num{0.0606} & \num{0.0948} & \num{0.0605} & \num{0.139} \\
+ & ICE & \num{0.169} & \num{0.169} & \num{0.169} & \num{0.169} & \num{0.169} & \num{0.169} & \num{0.169} \\
+\midrule
+OD & EV360 & \num{2.47e-09} & \num{2.47e-09} & \num{2.62e-09} & \num{2.20e-09} & \num{2.63e-09} & \num{2.18e-09} & \num{2.94e-09} \\
+ & EV850 & \num{5.20e-09} & \num{5.19e-09} & \num{5.38e-09} & \num{4.87e-09} & \num{5.39e-09} & \num{4.84e-09} & \num{5.77e-09} \\
+ & ICE & \num{2.55e-09} & \num{2.55e-09} & \num{2.55e-09} & \num{2.55e-09} & \num{2.55e-09} & \num{2.55e-09} & \num{2.55e-09} \\
+\midrule
+POF & EV360 & \num{5.06e-04} & \num{2.88e-04} & \num{3.31e-04} & \num{2.60e-04} & \num{3.48e-04} & \num{2.55e-04} & \num{4.62e-04} \\
+ & EV850 & \num{6.56e-04} & \num{3.90e-04} & \num{4.43e-04} & \num{3.56e-04} & \num{4.64e-04} & \num{3.49e-04} & \num{6.03e-04} \\
+ & ICE & \num{5.37e-04} & \num{5.37e-04} & \num{5.37e-04} & \num{5.37e-04} & \num{5.37e-04} & \num{5.37e-04} & \num{5.38e-04} \\
+\midrule
+AC & EV360 & \num{1.09e-03} & \num{3.36e-04} & \num{4.13e-04} & \num{3.01e-04} & \num{4.06e-04} & \num{2.94e-04} & \num{6.65e-04} \\
+ & EV850 & \num{1.46e-03} & \num{5.37e-04} & \num{6.31e-04} & \num{4.95e-04} & \num{6.23e-04} & \num{4.86e-04} & \num{9.40e-04} \\
+ & ICE & \num{4.01e-04} & \num{4.01e-04} & \num{4.01e-04} & \num{4.01e-04} & \num{4.01e-04} & \num{4.01e-04} & \num{4.02e-04} \\
+\midrule
+EU-terr & EV360 & \num{1.49e-03} & \num{7.19e-04} & \num{9.05e-04} & \num{6.52e-04} & \num{8.79e-04} & \num{6.23e-04} & \num{1.21e-03} \\
+ & EV850 & \num{1.98e-03} & \num{1.03e-03} & \num{1.26e-03} & \num{9.51e-04} & \num{1.23e-03} & \num{9.14e-04} & \num{1.63e-03} \\
+ & ICE & \num{9.86e-04} & \num{9.86e-04} & \num{9.86e-04} & \num{9.86e-04} & \num{9.86e-04} & \num{9.86e-04} & \num{9.87e-04} \\
+\midrule
+EU-fw & EV360 & \num{1.50e-04} & \num{2.08e-05} & \num{1.09e-04} & \num{1.77e-05} & \num{2.12e-05} & \num{1.86e-05} & \num{5.16e-05} \\
+ & EV850 & \num{1.90e-04} & \num{3.22e-05} & \num{1.41e-04} & \num{2.84e-05} & \num{3.27e-05} & \num{2.95e-05} & \num{6.99e-05} \\
+ & ICE & \num{1.82e-05} & \num{1.82e-05} & \num{1.82e-05} & \num{1.82e-05} & \num{1.82e-05} & \num{1.82e-05} & \num{1.82e-05} \\
+\midrule
+EU-mar & EV360 & \num{1.66e-04} & \num{7.36e-05} & \num{1.04e-04} & \num{6.44e-05} & \num{8.60e-05} & \num{6.13e-05} & \num{1.21e-04} \\
+ & EV850 & \num{2.17e-04} & \num{1.04e-04} & \num{1.42e-04} & \num{9.29e-05} & \num{1.19e-04} & \num{8.91e-05} & \num{1.63e-04} \\
+ & ICE & \num{9.21e-05} & \num{9.21e-05} & \num{9.21e-05} & \num{9.21e-05} & \num{9.21e-05} & \num{9.21e-05} & \num{9.22e-05} \\
+\midrule
+FET & EV360 & \num{0.717} & \num{0.406} & \num{0.553} & \num{0.391} & \num{0.422} & \num{0.389} & \num{0.509} \\
+ & EV850 & \num{1.01} & \num{0.629} & \num{0.809} & \num{0.612} & \num{0.649} & \num{0.608} & \num{0.756} \\
+ & ICE & \num{0.484} & \num{0.484} & \num{0.484} & \num{0.484} & \num{0.485} & \num{0.484} & \num{0.485} \\
+\midrule
+FET-inorg & EV360 & \num{0.701} & \num{0.39} & \num{0.537} & \num{0.376} & \num{0.404} & \num{0.373} & \num{0.488} \\
+ & EV850 & \num{0.99} & \num{0.609} & \num{0.789} & \num{0.592} & \num{0.626} & \num{0.589} & \num{0.729} \\
+ & ICE & \num{0.456} & \num{0.456} & \num{0.456} & \num{0.457} & \num{0.457} & \num{0.457} & \num{0.457} \\
+\midrule
+FET-org & EV360 & \num{0.0159} & \num{0.0159} & \num{0.0159} & \num{0.0152} & \num{0.0176} & \num{0.0151} & \num{0.0209} \\
+ & EV850 & \num{0.0206} & \num{0.0206} & \num{0.0206} & \num{0.0197} & \num{0.0227} & \num{0.0196} & \num{0.0267} \\
+ & ICE & \num{0.0278} & \num{0.0278} & \num{0.0278} & \num{0.0278} & \num{0.0278} & \num{0.0278} & \num{0.0279} \\
+\bottomrule
+\end{tabular}
+\end{table*}

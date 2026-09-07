@@ -157,7 +157,8 @@ COL_ORDER_PART4 = COL_ORDER[18:]
 #COL_ORDER_PART2 = COL_ORDER[9:]
 
 
-PLOTPATH = Path(__file__).resolve().parent / "Plots"
+# Output directory - use root-level Plots/ for consistency
+PLOTPATH = Path(__file__).resolve().parent.parent / "Plots"
 
 
 def get_impact_label(abbr: str):
@@ -383,7 +384,7 @@ def to_latex_panel_table(wide: pd.DataFrame, cols: List[str]) -> str:
         for c in cols:
             val = row[c]
             color = get_color(val, wide[c])
-            colored_cells.append(f"\\multicolumn{{1}}{{S[table-format=-1.2e-1, table-column-width=0.12\\textwidth]}}{{\\cellcolor{{{color}}}{format_val(val)}}}")
+            colored_cells.append(f"\\multicolumn{{1}}{{S[table-format=-1.2e-1]}}{{\\cellcolor{{{color}}}{format_val(val)}}}")
         return [row_name] + colored_cells
 
     # Rest of your function remains the same
@@ -399,7 +400,7 @@ def to_latex_panel_table(wide: pd.DataFrame, cols: List[str]) -> str:
     lines: List[str] = []
     latex_colors = generate_latex_colors()
     lines.append(latex_colors)
-    lines.append(r"\begin{tabular}{p{0.12\textwidth}" + " S[table-format=-1.2e-1, table-column-width=0.12\\textwidth]" * len(cols) + r"}")
+    lines.append(r"\begin{tabular}{l" + " S[table-format=-1.2e-1]" * len(cols) + r"}")
     lines.append(r"\toprule")
     header_cells = []
     for i, header in enumerate(headers):

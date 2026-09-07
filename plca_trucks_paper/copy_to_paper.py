@@ -164,6 +164,15 @@ def copy_files(source_dir, target_dir, dry_run=False, force=True, extensions=Non
         if source_file.is_file():
             # Check if file has one of the target extensions
             if any(source_file.name.endswith(ext) for ext in extensions):
+                # Skip files not used in manuscript
+                if source_file.name.endswith('_by_country.png'):
+                    print_info(f"Skipping (not in manuscript): {source_file.name}")
+                    continue
+                if source_file.name in ['all_categories_by_country.csv', 'stages_impactcats_all_categories.csv',
+                                              'panel_table.csv', 'panel_table_caption.tex', 'improvements.txt']:
+                    print_info(f"Skipping (not in manuscript): {source_file.name}")
+                    continue
+                
                 target_filename = source_file.name
                 
                 # Apply filename renaming for submission platform

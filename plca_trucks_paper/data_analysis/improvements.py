@@ -282,7 +282,7 @@ def _plot_prospective(df):
     # Give the legend some room on top
     plt.tight_layout(rect=[0, 0, 1, 0.88])
     plt.subplots_adjust(left=0.15, right=0.95, top=0.75, bottom=0.15)
-    fig.savefig(Path(__file__).resolve().parent / "Plots" / "improvements.png", dpi=1200, bbox_inches='tight', pad_inches=0.1)
+    fig.savefig(Path(__file__).resolve().parent.parent / "Plots" / "improvements.png", dpi=1200, bbox_inches='tight', pad_inches=0.1)
     plt.close(fig)
 
 
@@ -340,7 +340,7 @@ def create_plot_and_latex_formatted_table(baseline_run_dir: str,
 
     latex = table_fmt.to_latex(escape=False, column_format="l" + "r"*table_fmt.shape[1])
 
-    with open(Path(__file__).resolve().parent / "Plots" / "improvements.txt", "w") as text_file:
+    with open(Path(__file__).resolve().parent.parent / "Plots" / "improvements.txt", "w") as text_file:
         text_file.write(latex)
 
 

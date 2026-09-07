@@ -428,7 +428,7 @@ def plot_to_latex(dfp: pd.DataFrame):
     }
     item_title_map = {"ICE": "ICE", "EV360": "EV360", "EV850": "EV850"}
 
-    plots_dir = Path(__file__).resolve().parent / "Plots"
+    plots_dir = Path(__file__).resolve().parent.parent / "Plots"  # Use root-level Plots/
 
     # Export totals table with units (Table 2)
     to_latex_numtable_with_units(
@@ -642,7 +642,7 @@ def make_pie_plot_new(df):
     )
 
     plt.tight_layout()
-    plt.savefig(Path(__file__).resolve().parent / "Plots" / "lc_stages_sector_impacts_new_cats3.png")
+    plt.savefig(plots_dir / "lc_stages_sector_impacts_new_cats3.png")
     plt.show()
 
 
@@ -704,7 +704,7 @@ def make_impact_category_plot(run_dir: Path, year: int, scenario: str):
     energy_supply_mask = final_result['node_role'] == 'energy-upstream'
     final_result.loc[energy_supply_mask, 'node_role'] = final_result.loc[energy_supply_mask, 'truck_id'].map(lambda t: 'fuel_prod' if t == 'ice_390kw' else 'el_supply')
 
-    final_result.to_csv(Path(__file__).resolve().parent / "Plots" / "stages_impactcats_new_cats3.csv")
+    final_result.to_csv(plots_dir / "stages_impactcats_new_cats3.csv")
     plot_to_latex(final_result)
     make_pie_plot_new(final_result)
 

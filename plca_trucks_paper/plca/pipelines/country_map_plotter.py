@@ -656,7 +656,7 @@ def plot_map(
 # =============================================================================
 
 def get_diff_data_for_category(
-    run_name: str,
+    run_path: Path,
     scenario: str,
     ev_truck_id: str,
     ice_truck_id: str,
@@ -668,7 +668,7 @@ def get_diff_data_for_category(
     Used by create_plots.py to calculate consistent bounds across all years.
     
     Args:
-        run_name: Name of the study run
+        run_path: Path to the study run directory
         scenario: Scenario name
         ev_truck_id: EV truck identifier
         ice_truck_id: ICE truck identifier
@@ -678,8 +678,7 @@ def get_diff_data_for_category(
     Returns:
         DataFrame with columns: country, year, diff
     """
-    run_dir = Path(__file__).resolve().parent.parent.parent / "study_results" / run_name
-    df = load_results_long(run_dir)
+    df = load_results_long(run_path)
     
     all_diffs = []
     for year in years:

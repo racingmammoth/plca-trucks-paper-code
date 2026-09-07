@@ -13,15 +13,16 @@ NEW (2025-06):
 - Uses absolute values for CC, relative/percentage for others (configurable)
 
 Usage:
-    python plca/pipelines/create_plots.py
+    python plca/pipelines/create_plots.py --run-dir /path/to/prospective/run
 
 Configuration:
     Edit the constants at the top of this file to match your study setup:
-    - PROSP_RUN_NAME: Name of the prospective study run
     - SCENARIO: Scenario name to extract from results
     - EV_TRUCK_ID, ICE_TRUCK_ID: Truck identifiers
     - LCIA_METHODS: List of impact categories to visualize
     - YEARS: Years to generate maps for
+    - OUT_DIR_MAPS: Output directory for maps (default: Plots/all_countries)
+    - OUT_DIR_LEGENDS: Output directory for legends (default: Plots)
 
 Dependencies:
     - country_map_plotter: For map generation functions
@@ -66,8 +67,6 @@ PROSP_RUN_PATH = Path(args.run_dir[0])
 if not PROSP_RUN_PATH.exists():
     raise FileNotFoundError(f"Prospective run directory not found: {PROSP_RUN_PATH}")
 
-# Extract relative path for compatibility
-PROSP_RUN_NAME = f"prospective/{PROSP_RUN_PATH.name}"
 SCENARIO = "combo_large_lw_eu42"  # Scenario name in the results
 
 # Truck identifiers
@@ -91,8 +90,8 @@ LCIA_METHODS = ["climate_change", "particulate_matter", "human_toxicity_nc"]
 YEARS = [2025, 2030, 2040, 2050]
 
 # Output directories
-OUT_DIR_MAPS = "plots/all_countries"
-OUT_DIR_LEGENDS = "plots"
+OUT_DIR_MAPS = "Plots/all_countries"
+OUT_DIR_LEGENDS = "Plots"
 
 # Label configurations for each impact category
 # Convention: diff = ICE - EV, so positive = EV better
@@ -113,7 +112,7 @@ USE_PERCENTAGE_FOR_NON_CC = True
 
 
 def get_ice_values_for_category(
-    run_name: str,
+    run_path: Path,
     scenario: str,
     ice_truck_id: str,
     lcia_method_exact: str,
@@ -122,11 +121,17 @@ def get_ice_values_for_category(
     """
     Get ICE values for a category across multiple years.
     Used to convert absolute differences to percentages for legend labels.
+    
+    Args:
+        run_path: Path to the run directory
+        scenario: Scenario name
+        ice_truck_id: ICE truck identifier
+        lcia_method_exact: Exact LCIA method name
+        years: List of years to include
     """
     from country_map_plotter import load_results_long, CaseSpec, stage_values, ROLE_NAME
     
-    run_dir = study_results_dir / run_name
-    df = load_results_long(run_dir)
+    df = load_results_long(run_path)
     
     all_ice = []
     for year in years:
@@ -188,7 +193,7 @@ def main():
     print("\n" + "="*80)
     print("GENERATING WORLD MAPS AND LEGENDS")
     print("="*80)
-    print(f"Run: {PROSP_RUN_NAME}")
+    print(f"Run: {PROSP_RUN_PATH}")
     print(f"Scenario: {SCENARIO}")
     print(f"EV Truck: {EV_TRUCK_ID}")
     print(f"ICE Truck: {ICE_TRUCK_ID}")
@@ -206,7 +211,7 @@ def main():
         # Step 1: Get difference data for all years
         print(f"  Fetching data across all years...")
         diff_data_all_years = get_diff_data_for_category(
-            run_name=PROSP_RUN_NAME,
+            run_path=PROSP_RUN_PATH,
             scenario=SCENARIO,
             ev_truck_id=EV_TRUCK_ID,
             ice_truck_id=ICE_TRUCK_ID,
@@ -244,7 +249,7 @@ def main():
             # Get ICE values to convert to percentages
             print(f"  Fetching ICE values for percentage conversion...")
             ice_data = get_ice_values_for_category(
-                run_name=PROSP_RUN_NAME,
+                run_path=PROSP_RUN_PATH,
                 scenario=SCENARIO,
                 ice_truck_id=ICE_TRUCK_ID,
                 lcia_method_exact=lcia_method_exact,
