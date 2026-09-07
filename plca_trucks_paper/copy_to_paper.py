@@ -168,10 +168,17 @@ def copy_files(source_dir, target_dir, dry_run=False, force=True, extensions=Non
                 if source_file.name.endswith('_by_country.png'):
                     print_info(f"Skipping (not in manuscript): {source_file.name}")
                     continue
-                if source_file.name in ['all_categories_by_country.csv', 'stages_impactcats_all_categories.csv',
-                                              'panel_table.csv', 'panel_table_caption.tex', 'improvements.txt']:
-                    print_info(f"Skipping (not in manuscript): {source_file.name}")
-                    continue
+                
+                # Auxiliary files for manuscript generation (not included in manuscript itself)
+                auxiliary_files = [
+                    'all_categories_by_country.csv', 
+                    'stages_impactcats_all_categories.csv',
+                    'panel_table.csv', 
+                    'panel_table_caption.tex', 
+                    'improvements.txt'
+                ]
+                
+                is_auxiliary = source_file.name in auxiliary_files or source_file.name.startswith('panel_table_part')
                 
                 target_filename = source_file.name
                 
@@ -179,15 +186,19 @@ def copy_files(source_dir, target_dir, dry_run=False, force=True, extensions=Non
                 target_filename = rename_for_submission(target_filename)
                 
                 if flatten:
-                    # Copy directly to target_dir (flat structure)
-                    target_file = target_dir / target_filename
+                    # Auxiliary files go to source_data/ subfolder
+                    if is_auxiliary:
+                        target_file = target_dir / "source_data" / target_filename
+                    else:
+                        # Copy directly to target_dir (flat structure)
+                        target_file = target_dir / target_filename
                 else:
                     # Maintain subdirectory structure
                     rel_path = source_file.relative_to(source_dir)
                     target_file = target_dir / rel_path
                 
                 if dry_run:
-                    print_info(f"[DRY RUN] Would copy: {source_file.name} -> {target_filename}")
+                    print_info(f"[DRY RUN] Would copy: {source_file.name} -> {target_file}")
                     copied_count += 1
                 else:
                     # Check if we should copy
@@ -199,6 +210,9 @@ def copy_files(source_dir, target_dir, dry_run=False, force=True, extensions=Non
                     
                     if should_copy:
                         try:
+                            # Create parent directory if it doesn't exist
+                            target_file.parent.mkdir(parents=True, exist_ok=True)
+                            
                             shutil.copy2(source_file, target_file)
                             print_success(f"✓ Copied: {source_file.name} -> {target_filename}")
                             copied_count += 1

@@ -1026,3 +1026,6 @@ if __name__ == "__main__":
         split_table=True,
         sig_figs=3,
     )
+    
+    # Export all categories data as CSV for analysis scripts
+    df_si.to_csv(PAPER_PLOTS_DIR / "stages_impactcats_all_categories.csv", index=False)
