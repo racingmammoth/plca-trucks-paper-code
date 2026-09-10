@@ -2,12 +2,14 @@
 """
 Copy Script for pLCA Paper
 
-Copies ALL generated files from Plots/ directory to the paper directory.
-This ensures the code repo (Plots/) is the source of truth, and the paper
+Copies ALL generated files from Plots/ directory and SI tables from tables/ directory 
+to the paper directory.
+This ensures the code repo (Plots/ and tables/) is the source of truth, and the paper
 directory is just a copy for LaTeX compilation.
 
 Features:
 - FLAT structure: All files copied directly to paper directory root (no subdirectories)
+- SI tables copied to si/tables/ subdirectory
 - AUTO-RENAME: Files with long names are automatically renamed to match submission
   platform filename length requirements (e.g., all_regions_...climate_change_... -> all_ev_vs_ice_lifecycle_cc_...)
 
@@ -284,6 +286,10 @@ def main():
         print_warning(f"Found files in data_analysis/Plots/ - these should be moved to Plots/ root")
         # Note: We don't auto-copy from here to avoid confusion, but warn the user
     
+    # Also check tables/ directory for SI tables
+    tables_dir = script_dir / "tables"
+    copy_tables = tables_dir.exists()
+    
     paper_dir = Path(args.paper_dir)
     
     # Handle force flag
@@ -315,7 +321,7 @@ def main():
     
     print_info(f"Copying files with extensions: {', '.join(extensions)}")
     
-    # Copy files
+    # Copy files from Plots/
     flatten = not args.no_flatten  # Default is True (flatten)
     copied = copy_files(
         source_dir=source_dir,
@@ -325,6 +331,20 @@ def main():
         extensions=extensions,
         flatten=flatten
     )
+    
+    # Copy SI tables from tables/ to si/tables/
+    if copy_tables:
+        print_info(f"Copying SI tables from {tables_dir} to {paper_dir}/si/tables/")
+        si_target_dir = paper_dir / "si" / "tables"
+        tables_copied = copy_files(
+            source_dir=tables_dir,
+            target_dir=si_target_dir,
+            dry_run=args.dry_run,
+            force=force,
+            extensions=extensions,
+            flatten=True  # SI tables go directly into si/tables/
+        )
+        copied += tables_copied
     
     if args.dry_run:
         print_info(f"\nDry run complete. Would copy {copied} files.")

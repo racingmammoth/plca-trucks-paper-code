@@ -486,15 +486,18 @@ def process_all_ef_categories(run_dir: Path, year: int, scenario: str) -> pd.Dat
 
     # Aggregate climate change subcategories into main "Climate change" category
     # Per Alexis: do NOT consider subcategories for climate change
-    # TODO check what is being done here and perhaps fix!
+    # FIX: Remove aggregate category first to avoid double-counting when subcategories are mapped to it
+    climate_main = "ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100)"
     climate_subcats = [
         "ecoinvent-3.12 - EF v3.1 - climate change: biogenic - global warming potential (GWP100)",
         "ecoinvent-3.12 - EF v3.1 - climate change: fossil - global warming potential (GWP100)",
         "ecoinvent-3.12 - EF v3.1 - climate change: land use and land use change - global warming potential (GWP100)",
     ]
-    climate_main = "ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100)"
     
-    # Find rows with climate subcategories and map them to main climate change
+    # Remove aggregate category to prevent double-counting
+    df_filtered = df_filtered[df_filtered["impact_category"] != climate_main].copy()
+    
+    # Map subcategories to main climate change category
     for subcat in climate_subcats:
         mask = df_filtered["impact_category"] == subcat
         if mask.any():

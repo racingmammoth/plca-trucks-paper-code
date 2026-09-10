@@ -1,6 +1,6 @@
 truck_id,impact_category,node_role,value_per_tkm
 EV360,Acidification,Infrastructure and Maintenance,0.00011071861646101225
-EV360,Climate change,Infrastructure and Maintenance,0.039293363232605696
+EV360,Climate change,Infrastructure and Maintenance,0.019646681616302796
 EV360,Freshwater ecotoxicity,Infrastructure and Maintenance,0.15820787680267745
 EV360,Freshwater ecotoxicity (inorganics),Infrastructure and Maintenance,0.15388737600138716
 EV360,Freshwater ecotoxicity (organics),Infrastructure and Maintenance,0.004320500801289276
@@ -22,7 +22,7 @@ EV360,Particulate matter,Infrastructure and Maintenance,3.095602412035542e-09
 EV360,Photochemical ozone formation,Infrastructure and Maintenance,0.00017235144778493677
 EV360,Water use,Infrastructure and Maintenance,0.0054339969176561715
 EV850,Acidification,Infrastructure and Maintenance,0.00012221797511190253
-EV850,Climate change,Infrastructure and Maintenance,0.04339270066617844
+EV850,Climate change,Infrastructure and Maintenance,0.021696350333088872
 EV850,Freshwater ecotoxicity,Infrastructure and Maintenance,0.17455055789162907
 EV850,Freshwater ecotoxicity (inorganics),Infrastructure and Maintenance,0.1697704870804582
 EV850,Freshwater ecotoxicity (organics),Infrastructure and Maintenance,0.004780070811169868
@@ -44,7 +44,7 @@ EV850,Particulate matter,Infrastructure and Maintenance,3.4004033310176043e-09
 EV850,Photochemical ozone formation,Infrastructure and Maintenance,0.00018951580697008433
 EV850,Water use,Infrastructure and Maintenance,0.0060274682497040745
 ICE,Acidification,Infrastructure and Maintenance,0.00010662669740335847
-ICE,Climate change,Infrastructure and Maintenance,0.03783717246481474
+ICE,Climate change,Infrastructure and Maintenance,0.018918586232407636
 ICE,Freshwater ecotoxicity,Infrastructure and Maintenance,0.15238028892180527
 ICE,Freshwater ecotoxicity (inorganics),Infrastructure and Maintenance,0.14822183153036497
 ICE,Freshwater ecotoxicity (organics),Infrastructure and Maintenance,0.0041584573914403376
@@ -68,9 +68,9 @@ ICE,Water use,Infrastructure and Maintenance,0.0052268146502704674
 EV360,Acidification,Electricity supply,0.0003850166372421906
 EV360,Acidification,Non-exhaust emissions,4.670908948587878e-08
 EV360,Acidification,Vehicle Production and EoL,0.00016960510321488634
-EV360,Climate change,Electricity supply,0.13608489145627545
+EV360,Climate change,Electricity supply,0.0680424457281376
 EV360,Climate change,Non-exhaust emissions,0.0
-EV360,Climate change,Vehicle Production and EoL,0.03385293724730806
+EV360,Climate change,Vehicle Production and EoL,0.01692646862365403
 EV360,Freshwater ecotoxicity,Electricity supply,0.13255309166659102
 EV360,Freshwater ecotoxicity,Non-exhaust emissions,0.002960694863036
 EV360,Freshwater ecotoxicity,Vehicle Production and EoL,0.2151275206110249
@@ -134,9 +134,9 @@ EV360,Water use,Vehicle Production and EoL,0.016896773223701828
 EV850,Acidification,Electricity supply,0.00047105029296477704
 EV850,Acidification,Non-exhaust emissions,5.424209926155968e-08
 EV850,Acidification,Vehicle Production and EoL,0.00034690288758958625
-EV850,Climate change,Electricity supply,0.16649094276196047
+EV850,Climate change,Electricity supply,0.08324547138098012
 EV850,Climate change,Non-exhaust emissions,0.0
-EV850,Climate change,Vehicle Production and EoL,0.06869962696461805
+EV850,Climate change,Vehicle Production and EoL,0.034349813482309026
 EV850,Freshwater ecotoxicity,Electricity supply,0.16216837937644152
 EV850,Freshwater ecotoxicity,Non-exhaust emissions,0.0034381811414480002
 EV850,Freshwater ecotoxicity,Vehicle Production and EoL,0.4154105045012267
@@ -201,10 +201,10 @@ ICE,Acidification,Fuel production,0.0001747884022843143
 ICE,Acidification,Exhaust emissions,3.7078693159093715e-05
 ICE,Acidification,Non-exhaust emissions,4.4397107409849215e-08
 ICE,Acidification,Vehicle Production and EoL,8.34618071925213e-05
-ICE,Climate change,Fuel production,0.07234044604083636
-ICE,Climate change,Exhaust emissions,0.21191328958388803
+ICE,Climate change,Fuel production,0.03617022302041826
+ICE,Climate change,Exhaust emissions,0.10595664479194401
 ICE,Climate change,Non-exhaust emissions,0.0
-ICE,Climate change,Vehicle Production and EoL,0.01601656629935042
+ICE,Climate change,Vehicle Production and EoL,0.00800828314967521
 ICE,Freshwater ecotoxicity,Fuel production,0.23375747887706239
 ICE,Freshwater ecotoxicity,Exhaust emissions,0.000298247806196
 ICE,Freshwater ecotoxicity,Non-exhaust emissions,0.0028141479886560003
