@@ -2,7 +2,7 @@
 
 This repository contains the code and data to reproduce all results from the manuscript *"Future Environmental Impacts of Electric Heavy-Duty Trucks"* by Nicolodi, Laurent, and Rich.
 
-**Status:** Manuscript under review at *Applied Energy* (2026).
+**Status:** Manuscript under review at *Journal of Cleaner Production* (2026).
 
 ## 📁 Project Structure
 
