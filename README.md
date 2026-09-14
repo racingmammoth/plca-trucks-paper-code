@@ -109,4 +109,4 @@ MIT License.
 
 If you use this code, please cite:
 
-> Nicolodi, R., Laurent, A., Rich, J. (2026). Future Environmental Impacts of Electric Heavy-Duty Trucks. *Environmental Science & Technology*. (manuscript in preparation)
+> Nicolodi, R., Rich, J., Laurent, A. (2026). Future Environmental Impacts of Electric Heavy-Duty Trucks. *Journal of Cleaner Production*. (manuscript in preparation)
