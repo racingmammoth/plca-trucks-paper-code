@@ -1,6 +1,6 @@
 # Prospective Life Cycle Assessment of Electric Heavy-Duty Trucks
 
-This repository contains the code and data to reproduce all results from the manuscript *"Future Environmental Impacts of Electric Heavy-Duty Trucks"* by Nicolodi, Laurent, and Rich.
+This repository contains the code and data to reproduce all results from the manuscript *"Future Environmental Impacts of Electric Heavy-Duty Trucks"* by Nicolodi, Rich and Laurent.
 
 **Status:** Manuscript under review at *Journal of Cleaner Production* (2026).
 
@@ -19,8 +19,6 @@ This repository contains the code and data to reproduce all results from the man
 │   └── run.py                   # Main workflow entry point
 └── README.md                    # This file
 ```
-
-**Note on generated files:** `study_results/` directory contain generated output and is excluded from version control via `.gitignore`.
 
 ## 🛠️ Requirements
 
