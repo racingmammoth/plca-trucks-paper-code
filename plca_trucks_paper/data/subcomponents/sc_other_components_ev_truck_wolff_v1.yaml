@@ -1,0 +1,56 @@
+code: sc_other_components_ev_truck_wolff_v1
+name: other components for electric truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: other components for electric truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.41223271220139635
+  input_name: market for phenolic resin
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: phenolic resin
+- type: technosphere
+  input_db: bg
+  amount: 0.17046099395121458
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.030387895703638937
+  input_name: market for lubricating oil
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: lubricating oil
+- type: technosphere
+  input_db: bg
+  amount: 0.057104065170513536
+  input_name: market for ethylene glycol
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: ethylene glycol
+- type: technosphere
+  input_db: bg
+  amount: 0.32981433297323653
+  input_name: market for steel, low-alloyed
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed
+- type: technosphere
+  input_db: bg
+  amount: 0.17046099395121458
+  input_name: metal working, average for copper product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for copper product manufacturing
+- type: technosphere
+  input_db: bg
+  amount: 0.4122337630675202
+  input_name: metal working, average for steel product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for steel product manufacturing

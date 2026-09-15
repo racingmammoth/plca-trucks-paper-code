@@ -1,0 +1,34 @@
+\definecolor{color0}{RGB}{0, 153, 0}
+\definecolor{color1}{RGB}{0, 204, 0}
+\definecolor{color2}{RGB}{0, 255, 0}
+\definecolor{color3}{RGB}{255, 255, 204}
+\definecolor{color4}{RGB}{255, 153, 102}
+\definecolor{color5}{RGB}{255, 102, 0}
+\definecolor{color6}{RGB}{204, 0, 0}
+\begin{tabular}{l S[table-format=-1.2e-1] S[table-format=-1.2e-1] S[table-format=-1.2e-1] S[table-format=-1.2e-1]}
+\toprule
+ & \multicolumn{1}{c}{OD} & \multicolumn{1}{c}{PM} & \multicolumn{1}{c}{POF} & \multicolumn{1}{c}{WU} \\
+\midrule
+Baseline & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color3}5.14e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color3}8.68e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color3}4.83e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color3}0.116} \\
+\midrule
+\multicolumn{5}{l}{\textit{Electricity grid}} \\
+Norway & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}4.84e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}8.09e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color0}3.49e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color6}0.207} \\
+Germany & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}5.38e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}8.59e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}4.43e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color0}6.00e-02} \\
+Poland & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}5.20e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color5}9.36e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color6}6.56e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}8.21e-02} \\
+\midrule
+\multicolumn{5}{l}{\textit{Lifetime mileage (km)}} \\
+Low: 500.000 & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color6}8.11e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color6}1.10e-08} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color5}6.00e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color5}0.145} \\
+High: 1.200.000 & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}3.83e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}7.67e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}4.31e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}0.104} \\
+\midrule
+\multicolumn{5}{l}{\textit{Battery capacity (kWh)}} \\
+Low: 360 & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color0}2.42e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color0}6.48e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color0}3.64e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color1}7.97e-02} \\
+High: 1200 & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color6}7.68e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color6}1.07e-08} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color5}5.91e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color5}0.151} \\
+\midrule
+\multicolumn{5}{l}{\textit{Energy use}} \\
+Low: -10\% & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}5.10e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}8.59e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}4.67e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color2}0.109} \\
+High: +10\% & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}5.19e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}8.76e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}4.99e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}0.124} \\
+\midrule
+\multicolumn{5}{l}{\textit{HVAC assumption}} \\
+Min. daily temp. & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}5.14e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}8.68e-09} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}4.83e-04} & \multicolumn{1}{S[table-format=-1.2e-1]}{\cellcolor{color4}0.117} \\
+\bottomrule
+\end{tabular}

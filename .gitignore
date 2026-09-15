@@ -1,0 +1,12 @@
+*.pyc
+*.DS_Store
+
+# Output directories
+plca_trucks_paper/study_results_old/
+plca_trucks_paper/study_results/
+
+# Sensitive files
+plca_trucks_paper/setup/keys.py
+
+# Large data files
+plca_trucks_paper/plca/pipelines/all.geojson

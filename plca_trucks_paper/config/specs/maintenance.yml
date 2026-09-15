@@ -1,0 +1,12 @@
+version: 1.0
+
+meta:
+  name: "specs for maintenance of trucks"
+  unit: "unit"
+
+maintenance_items:
+  - db: "{bg_db_name}"
+    name: "maintenance, lorry 40 metric ton"
+    amount: 1
+    location: "RoW"
+    unit: "unit"

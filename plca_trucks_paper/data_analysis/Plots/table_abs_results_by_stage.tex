@@ -1,0 +1,42 @@
+% Requires: \usepackage{booktabs}
+% Requires: \usepackage{siunitx}
+% Requires: \usepackage{graphicx}  % for \resizebox (stage table)
+\begin{table}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.0pt}
+\sisetup{detect-all,group-digits=false}
+\caption{Absolute EF v3.1 midpoint results per tkm by life-cycle stage }
+\label{tab:abs_results_by_stage}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lllrrrrrr}
+\toprule
+Impact category & Unit (per tkm) & Truck & Veh. & Infra. and Maint. & Non-exh. & El. supply & Fuel prod. & Exhaust \\
+\midrule
+ &  & ICE & \num{7.702e-07} & \num{1.143e-07} & \num{0} & -- & \num{3.489e-08} & \num{0} \\
+Metals/Minerals &  & EV360 & \num{1.758e-06} & \num{1.196e-07} & \num{0} & \num{8.884e-08} & -- & -- \\
+ &  & EV850 & \num{3.512e-06} & \num{1.359e-07} & \num{0} & \num{1.087e-07} & -- & -- \\
+\midrule
+ &  & ICE & \num{0.00801} & \num{0.0189} & \num{0} & -- & \num{0.0362} & \num{0.106} \\
+Climate change & kg CO$_2$ eq & EV360 & \num{0.0169} & \num{0.0196} & \num{0} & \num{0.068} & -- & -- \\
+ &  & EV850 & \num{0.0343} & \num{0.0217} & \num{0} & \num{0.0832} & -- & -- \\
+\midrule
+ &  & ICE & \num{0.096} & \num{0.152} & \num{0.00281} & -- & \num{0.234} & \num{2.982e-04} \\
+Freshw. ecotox. &  & EV360 & \num{0.215} & \num{0.158} & \num{0.00296} & \num{0.133} & -- & -- \\
+ &  & EV850 & \num{0.415} & \num{0.175} & \num{0.00344} & \num{0.162} & -- & -- \\
+\midrule
+ &  & ICE & \num{5.110e-10} & \num{1.456e-10} & \num{1.001e-10} & -- & \num{1.775e-10} & \num{7.119e-11} \\
+Human tox. (nc) &  & EV360 & \num{9.286e-10} & \num{1.516e-10} & \num{1.053e-10} & \num{3.794e-10} & -- & -- \\
+ &  & EV850 & \num{1.664e-09} & \num{1.693e-10} & \num{1.223e-10} & \num{4.642e-10} & -- & -- \\
+\midrule
+ &  & ICE & \num{0.0422} & \num{1.12} & \num{0} & -- & \num{0.122} & \num{0} \\
+Land Use & Pt & EV360 & \num{0.0816} & \num{1.16} & \num{0} & \num{0.112} & -- & -- \\
+ &  & EV850 & \num{0.152} & \num{1.27} & \num{0} & \num{0.137} & -- & -- \\
+\midrule
+ &  & ICE & \num{6.480e-10} & \num{2.985e-09} & \num{1.252e-09} & -- & \num{1.293e-09} & \num{1.907e-10} \\
+PM health &  & EV360 & \num{1.435e-09} & \num{3.096e-09} & \num{1.317e-09} & \num{2.165e-09} & -- & -- \\
+ &  & EV850 & \num{2.972e-09} & \num{3.400e-09} & \num{1.530e-09} & \num{2.649e-09} & -- & -- \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

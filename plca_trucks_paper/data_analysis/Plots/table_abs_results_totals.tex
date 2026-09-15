@@ -1,0 +1,23 @@
+% Requires: \usepackage{booktabs}
+% Requires: \usepackage{siunitx}
+% Requires: \usepackage{graphicx}  % for \resizebox (stage table)
+\begin{table}[!t]
+\centering
+\small
+\setlength{\tabcolsep}{4.0pt}
+\sisetup{detect-all,group-digits=false}
+\caption{Absolute EF v3.1 midpoint results per tonne-kilometre (tkm) for the three truck archetypes. Values correspond to total life-cycle impacts (sum of all life-cycle stages).}
+\label{tab:abs_results_totals}
+\begin{tabular}{llrrr}
+\toprule
+Impact category & Unit (per tkm) & ICE & EV360 & EV850 \\
+\midrule
+Metals/Minerals &  & \num{9.194e-07} & \num{1.966e-06} & \num{3.757e-06} \\
+Climate change & kg CO$_2$ eq & \num{0.169} & \num{0.105} & \num{0.139} \\
+Freshw. ecotox. &  & \num{0.485} & \num{0.509} & \num{0.756} \\
+Human tox. (nc) &  & \num{1.005e-09} & \num{1.565e-09} & \num{2.420e-09} \\
+Land Use & Pt & \num{1.29} & \num{1.36} & \num{1.56} \\
+PM health &  & \num{6.369e-09} & \num{8.013e-09} & \num{1.055e-08} \\
+\bottomrule
+\end{tabular}
+\end{table}

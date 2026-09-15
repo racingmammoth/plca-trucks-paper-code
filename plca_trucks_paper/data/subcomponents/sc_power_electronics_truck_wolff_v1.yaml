@@ -1,0 +1,150 @@
+code: sc_power_electronics_truck_wolff_v1
+name: power electronics for truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: power electronics for truck (Wolff)
+comment: 'Derived from Wolff Power-el..xlsx; unit mass 9.543 kg per power electronics
+  unit. Simplified foreground: keep dominant materials + energy; small manufacturing
+  auxiliaries omitted. ''Other polymers/resins'' closes mass balance (includes e.g.,
+  coatings/potting that Wolff lists separately).'
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 6.7797519
+  input_name: heat and power co-generation, natural gas, 1MW electrical, lean burn
+  input_unit: megajoule
+  input_location: Europe without Switzerland
+  input_reference_product: heat, district or industrial, natural gas
+- type: technosphere
+  input_db: bg
+  amount: 2.8292628
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage
+- type: technosphere
+  input_db: bg
+  amount: 0.735608
+  input_name: market for aluminium alloy, AlLi
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium alloy, AlLi
+- type: technosphere
+  input_db: bg
+  amount: 0.0781187
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.0494702
+  input_name: market for brass
+  input_unit: kilogram
+  input_location: CH
+  input_reference_product: brass
+- type: technosphere
+  input_db: bg
+  amount: 0.0176357
+  input_name: market for steel, low-alloyed
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed
+- type: technosphere
+  input_db: bg
+  amount: 0.0163852
+  input_name: market for polypropylene, granulate
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: polypropylene, granulate
+- type: technosphere
+  input_db: bg
+  amount: 0.012259
+  input_name: market for polyethylene terephthalate, granulate, amorphous
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: polyethylene terephthalate, granulate, amorphous
+- type: technosphere
+  input_db: bg
+  amount: 0.0070631
+  input_name: market for polyphenylene sulfide
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: polyphenylene sulfide
+- type: technosphere
+  input_db: bg
+  amount: 0.00808
+  input_name: market for polyurethane, rigid foam
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: polyurethane, rigid foam
+- type: technosphere
+  input_db: bg
+  amount: 0.0041809
+  input_name: market for silicone product
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: silicone product
+- type: technosphere
+  input_db: bg
+  amount: 0.0031626
+  input_name: market for glass fibre
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: glass fibre
+- type: technosphere
+  input_db: bg
+  amount: 0.0043718
+  input_name: market for zinc
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: zinc
+- type: technosphere
+  input_db: bg
+  amount: 0.0023449
+  input_name: market for soft solder, Sn97Cu3
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: soft solder, Sn97Cu3
+- type: technosphere
+  input_db: bg
+  amount: 0.0010479
+  input_name: market for nickel, class 1
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: nickel, class 1
+- type: technosphere
+  input_db: bg
+  amount: 0.0060121
+  input_name: market for nylon 6-6, glass-filled
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: nylon 6-6, glass-filled
+- type: technosphere
+  input_db: bg
+  amount: 0.0048195
+  input_name: market for polycarbonate
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: polycarbonate
+- type: technosphere
+  input_db: bg
+  amount: 0.008
+  input_name: market for aluminium oxide, metallurgical
+  input_unit: kilogram
+  input_location: CN
+  input_reference_product: aluminium oxide, metallurgical
+- type: technosphere
+  input_db: bg
+  amount: 0.0020762
+  input_name: market for tin
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: tin
+- type: technosphere
+  input_db: bg
+  amount: 0.03936419999999996
+  input_name: market for epoxy resin, liquid
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: epoxy resin, liquid

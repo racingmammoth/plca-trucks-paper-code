@@ -1,0 +1,25 @@
+code: treatment_of_road_wear_emissions_v1
+name: treatment of road wear emissions, lorry
+unit: kilogram
+location: RER
+reference_product: treatment of road wear emissions, lorry
+comment: ''
+exchanges:
+- type: biosphere
+  input_db: bio
+  input_code: 66020d27-7ae4-4e59-83a3-89214b72c40a
+  amount: 0.5
+  input_name: Particulate Matter, > 10 um
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: b967e1bf-f09b-4c89-8740-ace21db47bba
+  amount: 0.23
+  input_name: Particulate Matter, > 2.5 um and < 10um
+  input_unit: kilogram
+- type: biosphere
+  input_db: bio
+  input_code: 21e46cb8-6233-4c99-bac3-c41d2ab99498
+  amount: 0.27
+  input_name: Particulate Matter, < 2.5 um
+  input_unit: kilogram

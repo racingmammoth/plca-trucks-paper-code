@@ -1,0 +1,20 @@
+version: 1.0
+
+meta:
+  name: "EoL full-ICE-based-recycling of truck"
+  unit: "unit"
+
+activities:
+  - db: "{bg_db_name}"
+    name: "treatment of used lorry, 40 metric ton"
+    location: "RoW"
+    amount: 1
+    unit: "unit"
+    applicability: "both"
+
+  - db: "{bg_db_name}"
+    name: "market for used Li-ion battery"
+    location: "GLO"
+    amount: "{battery_amount}"
+    unit: "kilogram"
+    applicability: "ev"

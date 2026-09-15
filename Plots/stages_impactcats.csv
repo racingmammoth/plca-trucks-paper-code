@@ -1,0 +1,79 @@
+,impact_category,truck_id,value_per_tkm,node_role
+0,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_360kwh,0.01964668161630291,infra_and_maint
+1,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_850kwh,0.021696350333089583,infra_and_maint
+2,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ice_390kw,0.01891858623240912,infra_and_maint
+3,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_360kwh,0.15820787680268758,infra_and_maint
+4,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_850kwh,0.17455055789162924,infra_and_maint
+5,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ice_390kw,0.15238028892181643,infra_and_maint
+6,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_360kwh,1.5162572658082958e-10,infra_and_maint
+7,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_850kwh,1.6929246153817517e-10,infra_and_maint
+8,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ice_390kw,1.4560290631352803e-10,infra_and_maint
+9,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_360kwh,1.1630393635312943,infra_and_maint
+10,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_850kwh,1.270295909665239,infra_and_maint
+11,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ice_390kw,1.1230127389707982,infra_and_maint
+12,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_360kwh,1.195990208113614e-07,infra_and_maint
+13,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_850kwh,1.3589613720946877e-07,infra_and_maint
+14,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ice_390kw,1.1433247656032193e-07,infra_and_maint
+15,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_360kwh,3.0956024120352867e-09,infra_and_maint
+16,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_850kwh,3.400403331017485e-09,infra_and_maint
+17,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ice_390kw,2.984845673565922e-09,infra_and_maint
+18,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_360kwh,0.08576554634070184,fuel_prod
+19,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_360kwh,0.16707249622219394,fuel_prod
+20,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_360kwh,4.78253769749339e-10,fuel_prod
+21,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_360kwh,0.14166442269049495,fuel_prod
+22,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_360kwh,1.1196980788593351e-07,fuel_prod
+23,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_360kwh,2.7287916658336677e-09,fuel_prod
+24,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_360kwh,0.016926468623654014,veh_prod_eol
+25,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_360kwh,0.0,ne_emissions
+26,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_360kwh,0.2151275206110179,veh_prod_eol
+27,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_360kwh,0.002960694863036,ne_emissions
+28,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_360kwh,9.285709714386654e-10,veh_prod_eol
+29,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_360kwh,1.0532854390232771e-10,ne_emissions
+30,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_360kwh,0.08164374748798547,veh_prod_eol
+31,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_360kwh,0.0,ne_emissions
+32,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_360kwh,1.7575579097294042e-06,veh_prod_eol
+33,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_360kwh,0.0,ne_emissions
+34,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_360kwh,1.4346028146349764e-09,veh_prod_eol
+35,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_360kwh,1.317344582717118e-09,ne_emissions
+36,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_850kwh,0.1038268657571874,fuel_prod
+37,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_850kwh,0.2022549023098014,fuel_prod
+38,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_850kwh,5.789758889775595e-10,fuel_prod
+39,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_850kwh,0.171506638685529,fuel_prod
+40,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_850kwh,1.3554714383367323e-07,fuel_prod
+41,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_850kwh,3.303364405017533e-09,fuel_prod
+42,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_850kwh,0.03434981348230898,veh_prod_eol
+43,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ev_390kw_850kwh,0.0,ne_emissions
+44,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_850kwh,0.41541050450123534,veh_prod_eol
+45,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ev_390kw_850kwh,0.0034381811414480002,ne_emissions
+46,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_850kwh,1.6641229006505802e-09,veh_prod_eol
+47,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ev_390kw_850kwh,1.223154120205683e-10,ne_emissions
+48,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_850kwh,0.15229072490095558,veh_prod_eol
+49,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ev_390kw_850kwh,0.0,ne_emissions
+50,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_850kwh,3.512120024889913e-06,veh_prod_eol
+51,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ev_390kw_850kwh,0.0,ne_emissions
+52,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_850kwh,2.9718700032353796e-09,veh_prod_eol
+53,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ev_390kw_850kwh,1.5297993990634482e-09,ne_emissions
+54,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ice_390kw,0.043284460179381826,el_supply
+55,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ice_390kw,0.11396961641441501,exhaust-emissions
+56,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ice_390kw,0.2797346944824437,el_supply
+57,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ice_390kw,0.000320802804954,exhaust-emissions
+58,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ice_390kw,2.1238951148759186e-10,el_supply
+59,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ice_390kw,7.657699410502749e-11,exhaust-emissions
+60,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ice_390kw,0.14567036396095018,el_supply
+61,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ice_390kw,0.0,exhaust-emissions
+62,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ice_390kw,4.175448657476273e-08,el_supply
+63,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ice_390kw,0.0,exhaust-emissions
+64,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ice_390kw,1.547418445860528e-09,el_supply
+65,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ice_390kw,2.051428050956719e-10,exhaust-emissions
+66,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ice_390kw,0.00800828314967525,veh_prod_eol
+67,ecoinvent-3.12 - EF v3.1 - climate change - global warming potential (GWP100),ice_390kw,0.0,ne_emissions
+68,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ice_390kw,0.09602901068011711,veh_prod_eol
+69,ecoinvent-3.12 - EF v3.1 - ecotoxicity: freshwater - comparative toxic unit for ecosystems (CTUe),ice_390kw,0.0028141479886560003,ne_emissions
+70,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ice_390kw,5.110090940943994e-10,veh_prod_eol
+71,ecoinvent-3.12 - EF v3.1 - human toxicity: non-carcinogenic - comparative toxic unit for human (CTUh),ice_390kw,1.001150483848462e-10,ne_emissions
+72,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ice_390kw,0.04224260103845944,veh_prod_eol
+73,ecoinvent-3.12 - EF v3.1 - land use - soil quality index,ice_390kw,0.0,ne_emissions
+74,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ice_390kw,7.701916645872271e-07,veh_prod_eol
+75,ecoinvent-3.12 - EF v3.1 - material resources: metals/minerals - abiotic depletion potential (ADP): elements (ultimate reserves),ice_390kw,0.0,ne_emissions
+76,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ice_390kw,6.479532832894363e-10,veh_prod_eol
+77,ecoinvent-3.12 - EF v3.1 - particulate matter formation - impact on human health,ice_390kw,1.252139340200185e-09,ne_emissions

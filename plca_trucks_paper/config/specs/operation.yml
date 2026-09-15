@@ -1,0 +1,39 @@
+version: 1.0
+
+meta:
+  name: "specs for operation of trucks"
+  unit: "ton-kilometer"
+
+
+lifetime: # TODO make these overridable by study.yml! And maybe rename to default_lifetime?
+  km: "{lifetime_km}"
+  years: "{number_years}" # TODO check if and if so where this is used!
+  payload: "{payload_ton}"
+  empty_weight_kg: "{empty_weight_kg}"
+  country: "{country}"
+  lifetime_payload_tkm: "{lifetime_payload_tkm}"
+
+
+energy_models:
+  ev:
+    type: ev
+    electricity_per_tkm: "{electricity_per_tkm}"
+    electricity_per_tkm_driving: "{electricity_per_tkm_driving}"
+    electricity_per_tkm_hvac: "{electricity_per_tkm_hvac}"
+    electricity_market:
+      db: "{bg_db_name}"
+      name: "market for electricity, medium voltage"
+      location: "{country}"
+  ice:
+    type: ice
+    fuel_l_per_tkm: "{fuel_l_per_tkm}"
+    fuel_l_per_tkm_driving: "{fuel_l_per_tkm_driving}" 
+    fuel_l_per_tkm_hvac: "{fuel_l_per_tkm_hvac}" 
+    fuel_market:
+      db: "{bg_db_name}"
+      name: "market group for diesel, low-sulfur"
+      location: "GLO"
+    reference_ei_activity:
+      db: "{bg_db_name}"
+      name: "transport, freight, lorry, >32 metric ton, diesel, EURO 6"
+      location: "RER"

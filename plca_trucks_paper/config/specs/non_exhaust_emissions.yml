@@ -1,0 +1,21 @@
+version: 1.0
+
+meta:
+  name: "specs for non exhaust emission items of trucks"
+  unit: "ton-kilometer"
+
+ne_emission_items:
+  - db: "{component_db_name}"
+    name: "treatment of brake wear emissions, lorry"
+    amount_per_tkm: "{brake_wear_amount_per_tkm}"
+    unit: "kilogram"
+
+  - db: "{component_db_name}"
+    name: "treatment of tyre wear emissions, lorry"
+    amount_per_tkm: "{tyre_wear_amount_per_tkm}"
+    unit: "kilogram"
+
+  - db: "{component_db_name}"
+    name: "treatment of road wear emissions, lorry"
+    amount_per_tkm: "{road_wear_amount_per_tkm}"
+    unit: "kilogram"

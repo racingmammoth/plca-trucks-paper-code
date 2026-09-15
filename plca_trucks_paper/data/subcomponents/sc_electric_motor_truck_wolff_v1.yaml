@@ -1,0 +1,338 @@
+code: sc_electric_motor_truck_wolff_v1
+name: electric motor for truck (Wolff)
+unit: kilogram
+location: GLO
+reference_product: electric motor for truck (Wolff)
+comment: ''
+exchanges:
+- type: technosphere
+  input_db: bg
+  amount: 0.22398724784257681
+  input_name: market for aluminium, cast alloy
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: aluminium, cast alloy
+- type: technosphere
+  input_db: bg
+  amount: 0.00026108943000054965
+  input_name: market for boron carbide
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: boron carbide
+- type: technosphere
+  input_db: bg
+  amount: 0.06854284614961799
+  input_name: market for copper, cathode
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: copper, cathode
+- type: technosphere
+  input_db: bg
+  amount: 0.0007970098389490463
+  input_name: market for dysprosium oxide
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: dysprosium oxide
+- type: technosphere
+  input_db: bg
+  amount: 0.012917056010553507
+  input_name: market for ferrosilicon
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: ferrosilicon
+- type: technosphere
+  input_db: bg
+  amount: 0.0030506238663222116
+  input_name: market for orthophthalic acid based unsaturated polyester resin
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: orthophthalic acid based unsaturated polyester resin
+- type: technosphere
+  input_db: bg
+  amount: 0.0016352443247402845
+  input_name: market for xylene, mixed
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: xylene, mixed
+- type: technosphere
+  input_db: bg
+  amount: 0.0042598801736931785
+  input_name: market for epoxy resin, liquid
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: epoxy resin, liquid
+- type: technosphere
+  input_db: bg
+  amount: 0.004754575935799483
+  input_name: market for alkyd resin, long oil, without solvent, in 70% white spirit
+    solution state
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: alkyd resin, long oil, without solvent, in 70% white spirit
+    solution state
+- type: technosphere
+  input_db: bg
+  amount: 0.035521904029022146
+  input_name: market for steel, low-alloyed, hot rolled
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, low-alloyed, hot rolled
+- type: technosphere
+  input_db: bg
+  amount: 0.0007695267410542516
+  input_name: market for methyl methacrylate
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: methyl methacrylate
+- type: technosphere
+  input_db: bg
+  amount: 9.619084263178145e-05
+  input_name: market for glass fibre
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: glass fibre
+- type: technosphere
+  input_db: bg
+  amount: 0.00035728027263233107
+  input_name: market for expanded vermiculite
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: expanded vermiculite
+- type: technosphere
+  input_db: bg
+  amount: 5.49661957895894e-05
+  input_name: market for silicone product
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: silicone product
+- type: technosphere
+  input_db: bg
+  amount: 0.007008189963172648
+  input_name: market for neodymium oxide
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: neodymium oxide
+- type: technosphere
+  input_db: bg
+  amount: 0.00017864013631616553
+  input_name: market for nickel, class 1
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: nickel, class 1
+- type: technosphere
+  input_db: bg
+  amount: 8.24492936843841e-05
+  input_name: market for nylon 6-6
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: nylon 6-6
+- type: technosphere
+  input_db: bg
+  amount: 0.0039575660968504366
+  input_name: market for polyethylene terephthalate, granulate, amorphous, recycled
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: polyethylene terephthalate, granulate, amorphous, recycled
+- type: technosphere
+  input_db: bg
+  amount: 0.0005359204089484967
+  input_name: market for phenolic resin
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: phenolic resin
+- type: technosphere
+  input_db: bg
+  amount: 0.0013466717968449403
+  input_name: market for silica sand
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: silica sand
+- type: technosphere
+  input_db: bg
+  amount: 0.0003847633705271258
+  input_name: market for polydimethylsiloxane
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: polydimethylsiloxane
+- type: technosphere
+  input_db: bg
+  amount: 0.013878964436871323
+  input_name: market for steel, chromium steel 18/8, hot rolled
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: steel, chromium steel 18/8, hot rolled
+- type: technosphere
+  input_db: bg
+  amount: 0.6156213928434012
+  input_name: steel production, converter, unalloyed
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: steel, unalloyed
+- type: technosphere
+  input_db: bg
+  amount: 1.4593524982135986
+  input_name: market group for electricity, medium voltage
+  input_unit: kilowatt hour
+  input_location: RER
+  input_reference_product: electricity, medium voltage
+- type: technosphere
+  input_db: bg
+  amount: 2.2536140273731653
+  input_name: market group for heat, district or industrial, natural gas
+  input_unit: megajoule
+  input_location: RER
+  input_reference_product: heat, district or industrial, natural gas
+- type: technosphere
+  input_db: bg
+  amount: 0.6608860550761282
+  input_name: market for hot rolling, steel
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: hot rolling, steel
+- type: technosphere
+  input_db: bg
+  amount: 0.013878964436871323
+  input_name: sheet rolling, steel
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: sheet rolling, steel
+- type: technosphere
+  input_db: bg
+  amount: 0.035508162480074754
+  input_name: section bar rolling, steel
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: section bar rolling, steel
+- type: technosphere
+  input_db: bg
+  amount: 0.035508162480074754
+  input_name: metal working, average for steel product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for steel product manufacturing
+- type: technosphere
+  input_db: bg
+  amount: 0.0003847633705271258
+  input_name: zinc coating, pieces
+  input_unit: square meter
+  input_location: RER
+  input_reference_product: zinc coat, pieces
+- type: technosphere
+  input_db: bg
+  amount: 0.0678557687022481
+  input_name: wire drawing, copper
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: wire drawing, copper
+- type: technosphere
+  input_db: bg
+  amount: 0.0007008189963172648
+  input_name: sheet rolling, copper
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: sheet rolling, copper
+- type: technosphere
+  input_db: bg
+  amount: 0.0007008189963172648
+  input_name: metal working, average for copper product manufacturing
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: metal working, average for copper product manufacturing
+- type: technosphere
+  input_db: bg
+  amount: 5.49661957895894e-05
+  input_name: tin plating, pieces
+  input_unit: square meter
+  input_location: RER
+  input_reference_product: tin plating, pieces
+- type: technosphere
+  input_db: bg
+  amount: 0.0019100753036882317
+  input_name: injection moulding
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: injection moulding
+- type: technosphere
+  input_db: bg
+  amount: 0.0024322541636893308
+  input_name: extrusion, plastic film
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: extrusion, plastic film
+- type: technosphere
+  input_db: bg
+  amount: 0.0001099323915791788
+  input_name: market for sodium hydroxide, without water, in 50% solution state
+  input_unit: kilogram
+  input_location: RoW
+  input_reference_product: sodium hydroxide, without water, in 50% solution state
+- type: technosphere
+  input_db: bg
+  amount: 0.0019925245973726156
+  input_name: market for lubricating oil
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: lubricating oil
+- type: technosphere
+  input_db: bg
+  amount: 7.145605452646622e-05
+  input_name: market for hydrochloric acid, without water, in 30% solution state
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: hydrochloric acid, without water, in 30% solution state
+- type: technosphere
+  input_db: bg
+  amount: 0.00017451767163194633
+  input_name: market for isopropanol
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: isopropanol
+- type: technosphere
+  input_db: bg
+  amount: 0.0016489858736876818
+  input_name: market for lubricating oil
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: lubricating oil
+- type: technosphere
+  input_db: bg
+  amount: 0.00016627274226350792
+  input_name: market for nitric acid, without water, in 50% solution state
+  input_unit: kilogram
+  input_location: RER w/o RU
+  input_reference_product: nitric acid, without water, in 50% solution state
+- type: technosphere
+  input_db: bg
+  amount: 0.05929478370801957
+  input_name: market for nitrogen, liquid
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: nitrogen, liquid
+- type: technosphere
+  input_db: bg
+  amount: 0.0001566536580003298
+  input_name: market for potassium carbonate
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: potassium carbonate
+- type: technosphere
+  input_db: bg
+  amount: 0.0001566536580003298
+  input_name: market for potassium hydroxide
+  input_unit: kilogram
+  input_location: GLO
+  input_reference_product: potassium hydroxide
+- type: technosphere
+  input_db: bg
+  amount: 0.25180014291210906
+  input_name: market for water, deionised
+  input_unit: kilogram
+  input_location: Europe without Switzerland
+  input_reference_product: water, deionised
+- type: technosphere
+  input_db: bg
+  amount: 0.03710218215797285
+  input_name: market group for tap water
+  input_unit: kilogram
+  input_location: RER
+  input_reference_product: tap water

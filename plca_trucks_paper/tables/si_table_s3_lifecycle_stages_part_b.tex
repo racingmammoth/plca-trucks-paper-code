@@ -1,0 +1,57 @@
+% Requires: \usepackage{booktabs}
+% Requires: \usepackage{siunitx}
+\begin{table*}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\sisetup{detect-all,group-digits=false}
+\caption{Life-cycle stage contributions by EF v3.1 impact category (continued), per tonne-kilometre (tkm).\newline Categories: human toxicity (non-carcinogenic - HT-nc; non-carcinogenic inorganics - HT-nc-inorg; non-carcinogenic organics - HT-nc-org; CTUh/tkm); ionising radiation (IR - kBq U235 eq/tkm); land use (LU - Pt/tkm); ozone depletion (OD - kg CFC-11 eq/tkm); particulate matter (PM - DALY/tkm); photochemical ozone formation (POF - kg NMVOC eq/tkm); resource use (fossils - ER - MJ/tkm; minerals and metals - MR - kg Sb eq/tkm); water use (WU - m$^3$ depr/tkm).\newline Stages: see Table \ref{tab:si_lifecycle_stagesa} for abbreviations.}\label{tab:si_lifecycle_stagesb}
+\begin{tabular}{llrrrrrrr}\toprule
+Category (Unit) & Truck & Vehicle & Infra. & El. supply & Fuel prod. & Non-exhaust & Exhaust \\
+\midrule
+HT-nc (CTUh) & EV360 & \num{9.29e-10} & \num{1.52e-10} & \num{3.79e-10} & -- & \num{1.05e-10} & -- \\
+ & EV850 & \num{1.66e-09} & \num{1.69e-10} & \num{4.64e-10} & -- & \num{1.22e-10} & -- \\
+ & ICE & \num{5.11e-10} & \num{1.46e-10} & -- & \num{1.77e-10} & \num{1.00e-10} & \num{7.12e-11} \\
+\midrule
+HT-nc-inorg (CTUh) & EV360 & \num{8.79e-10} & \num{1.39e-10} & \num{3.65e-10} & -- & \num{1.05e-10} & -- \\
+ & EV850 & \num{1.58e-09} & \num{1.55e-10} & \num{4.47e-10} & -- & \num{1.22e-10} & -- \\
+ & ICE & \num{4.84e-10} & \num{1.33e-10} & -- & \num{1.52e-10} & \num{1.00e-10} & \num{3.25e-11} \\
+\midrule
+HT-nc-org (CTUh) & EV360 & \num{5.01e-11} & \num{1.31e-11} & \num{1.42e-11} & -- & -- & -- \\
+ & EV850 & \num{8.81e-11} & \num{1.45e-11} & \num{1.74e-11} & -- & -- & -- \\
+ & ICE & \num{2.70e-11} & \num{1.26e-11} & -- & \num{2.51e-11} & -- & \num{3.87e-11} \\
+\midrule
+IR (kBq U235 eq) & EV360 & \num{1.49e-03} & \num{9.56e-04} & \num{7.40e-03} & -- & -- & -- \\
+ & EV850 & \num{3.14e-03} & \num{1.06e-03} & \num{9.05e-03} & -- & -- & -- \\
+ & ICE & \num{5.74e-04} & \num{9.20e-04} & -- & \num{4.23e-04} & -- & -- \\
+\midrule
+LU (Pt) & EV360 & \num{0.0816} & \num{1.16} & \num{0.112} & -- & -- & -- \\
+ & EV850 & \num{0.152} & \num{1.27} & \num{0.137} & -- & -- & -- \\
+ & ICE & \num{0.0422} & \num{1.12} & -- & \num{0.122} & -- & -- \\
+\midrule
+OD (kg CFC-11 eq) & EV360 & \num{1.62e-09} & \num{4.62e-10} & \num{8.50e-10} & -- & -- & -- \\
+ & EV850 & \num{4.22e-09} & \num{5.13e-10} & \num{1.04e-09} & -- & -- & -- \\
+ & ICE & \num{1.26e-10} & \num{4.44e-10} & -- & \num{1.98e-09} & -- & -- \\
+\midrule
+PM (DALY) & EV360 & \num{1.43e-09} & \num{3.10e-09} & \num{2.17e-09} & -- & \num{1.32e-09} & -- \\
+ & EV850 & \num{2.97e-09} & \num{3.40e-09} & \num{2.65e-09} & -- & \num{1.53e-09} & -- \\
+ & ICE & \num{6.48e-10} & \num{2.98e-09} & -- & \num{1.29e-09} & \num{1.25e-09} & \num{1.91e-10} \\
+\midrule
+POF (kg NMVOC eq) & EV360 & \num{7.34e-05} & \num{1.72e-04} & \num{2.16e-04} & -- & \num{2.76e-09} & -- \\
+ & EV850 & \num{1.48e-04} & \num{1.90e-04} & \num{2.65e-04} & -- & \num{3.20e-09} & -- \\
+ & ICE & \num{3.68e-05} & \num{1.66e-04} & -- & \num{2.80e-04} & \num{2.62e-09} & \num{5.50e-05} \\
+\midrule
+ER (MJ) & EV360 & \num{0.222} & \num{0.387} & \num{0.95} & -- & -- & -- \\
+ & EV850 & \num{0.445} & \num{0.427} & \num{1.16} & -- & -- & -- \\
+ & ICE & \num{0.108} & \num{0.372} & -- & \num{1.76} & -- & -- \\
+\midrule
+MR (kg Sb eq) & EV360 & \num{1.76e-06} & \num{1.20e-07} & \num{8.88e-08} & -- & -- & -- \\
+ & EV850 & \num{3.51e-06} & \num{1.36e-07} & \num{1.09e-07} & -- & -- & -- \\
+ & ICE & \num{7.70e-07} & \num{1.14e-07} & -- & \num{3.49e-08} & -- & -- \\
+\midrule
+WU (m$^3$ depr) & EV360 & \num{0.0169} & \num{5.43e-03} & \num{0.023} & -- & -- & -- \\
+ & EV850 & \num{0.0401} & \num{6.03e-03} & \num{0.0281} & -- & -- & -- \\
+ & ICE & \num{3.91e-03} & \num{5.23e-03} & -- & \num{2.98e-03} & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table*}

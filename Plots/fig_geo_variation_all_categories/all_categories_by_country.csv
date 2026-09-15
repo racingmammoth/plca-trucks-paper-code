@@ -1,0 +1,526 @@
+country,truck,impact_per_tkm,category,unit
+PL,EV360,0.183990790103152,Climate change,kg CO$_2$ eq
+PL,EV850,0.23450413347495003,Climate change,kg CO$_2$ eq
+PL,ICE,0.184029102256125,Climate change,kg CO$_2$ eq
+FR,EV360,0.054962035887718,Climate change,kg CO$_2$ eq
+FR,EV850,0.078312516827648,Climate change,kg CO$_2$ eq
+FR,ICE,0.184022539597631,Climate change,kg CO$_2$ eq
+DE,EV360,0.11539723953425,Climate change,kg CO$_2$ eq
+DE,EV850,0.151481587129738,Climate change,kg CO$_2$ eq
+DE,ICE,0.184025162919456,Climate change,kg CO$_2$ eq
+SE,EV360,0.04127568030097,Climate change,kg CO$_2$ eq
+SE,EV850,0.061737749086462006,Climate change,kg CO$_2$ eq
+SE,ICE,0.18403434890387402,Climate change,kg CO$_2$ eq
+ES,EV360,0.07650291098822701,Climate change,kg CO$_2$ eq
+ES,EV850,0.10439228944327301,Climate change,kg CO$_2$ eq
+ES,ICE,0.18407501909475701,Climate change,kg CO$_2$ eq
+NO,EV360,0.041107269419036,Climate change,kg CO$_2$ eq
+NO,EV850,0.061533651400655004,Climate change,kg CO$_2$ eq
+NO,ICE,0.18403566056287002,Climate change,kg CO$_2$ eq
+AVG,EV360,0.122338695923662,Climate change,kg CO$_2$ eq
+AVG,EV850,0.1598730289043893,Climate change,kg CO$_2$ eq
+AVG,ICE,0.1841809461153081,Climate change,kg CO$_2$ eq
+PL,EV360,9.827091351388847e-05,"Climate change, biogenic",kg CO$_2$ eq
+PL,EV850,0.00010745351851300001,"Climate change, biogenic",kg CO$_2$ eq
+PL,ICE,6.542534849255327e-05,"Climate change, biogenic",kg CO$_2$ eq
+FR,EV360,7.996757726712266e-05,"Climate change, biogenic",kg CO$_2$ eq
+FR,EV850,8.530583036044934e-05,"Climate change, biogenic",kg CO$_2$ eq
+FR,ICE,6.542333580786544e-05,"Climate change, biogenic",kg CO$_2$ eq
+DE,EV360,0.00036291802082600005,"Climate change, biogenic",kg CO$_2$ eq
+DE,EV850,0.00042788118526200004,"Climate change, biogenic",kg CO$_2$ eq
+DE,ICE,6.542414035735325e-05,"Climate change, biogenic",kg CO$_2$ eq
+SE,EV360,0.000130594174086,"Climate change, biogenic",kg CO$_2$ eq
+SE,EV850,0.000146563211223,"Climate change, biogenic",kg CO$_2$ eq
+SE,ICE,6.542695764393021e-05,"Climate change, biogenic",kg CO$_2$ eq
+ES,EV360,0.00010909180224,"Climate change, biogenic",kg CO$_2$ eq
+ES,EV850,0.00012056626108400001,"Climate change, biogenic",kg CO$_2$ eq
+ES,ICE,6.543943078719183e-05,"Climate change, biogenic",kg CO$_2$ eq
+NO,EV360,0.00010853447490100001,"Climate change, biogenic",kg CO$_2$ eq
+NO,EV850,0.000119860265288,"Climate change, biogenic",kg CO$_2$ eq
+NO,ICE,6.542735990060283e-05,"Climate change, biogenic",kg CO$_2$ eq
+AVG,EV360,0.00023067795437859746,"Climate change, biogenic",kg CO$_2$ eq
+AVG,EV850,0.00026774028460435986,"Climate change, biogenic",kg CO$_2$ eq
+AVG,ICE,6.547191764152136e-05,"Climate change, biogenic",kg CO$_2$ eq
+PL,EV360,0.18380637242567002,"Climate change, fossil",kg CO$_2$ eq
+PL,EV850,0.23427564656930003,"Climate change, fossil",kg CO$_2$ eq
+PL,ICE,0.18390825472652803,"Climate change, fossil",kg CO$_2$ eq
+FR,EV360,0.054804118040299006,"Climate change, fossil",kg CO$_2$ eq
+FR,EV850,0.078116093869806,"Climate change, fossil",kg CO$_2$ eq
+FR,ICE,0.183901695943072,"Climate change, fossil",kg CO$_2$ eq
+DE,EV360,0.11484054625984401,"Climate change, fossil",kg CO$_2$ eq
+DE,EV850,0.15080235740566802,"Climate change, fossil",kg CO$_2$ eq
+DE,ICE,0.18390431771590002,"Climate change, fossil",kg CO$_2$ eq
+SE,EV360,0.040562398349008,"Climate change, fossil",kg CO$_2$ eq
+SE,EV850,0.060869183712907005,"Climate change, fossil",kg CO$_2$ eq
+SE,ICE,0.18391349827622502,"Climate change, fossil",kg CO$_2$ eq
+ES,EV360,0.07600504513264801,"Climate change, fossil",kg CO$_2$ eq
+ES,EV850,0.10378426870151401,"Climate change, fossil",kg CO$_2$ eq
+ES,ICE,0.183954144452555,"Climate change, fossil",kg CO$_2$ eq
+NO,EV360,0.040911888336205,"Climate change, fossil",kg CO$_2$ eq
+NO,EV850,0.061291919186563,"Climate change, fossil",kg CO$_2$ eq
+NO,ICE,0.18391480916074202,"Climate change, fossil",kg CO$_2$ eq
+AVG,EV360,0.12173248162023043,"Climate change, fossil",kg CO$_2$ eq
+AVG,EV850,0.15913405231369418,"Climate change, fossil",kg CO$_2$ eq
+AVG,ICE,0.18406000892621446,"Climate change, fossil",kg CO$_2$ eq
+PL,EV360,8.614676396765437e-05,"Climate change, LULUC",kg CO$_2$ eq
+PL,EV850,0.000121033387136,"Climate change, LULUC",kg CO$_2$ eq
+PL,ICE,5.5422181103986455e-05,"Climate change, LULUC",kg CO$_2$ eq
+FR,EV360,7.795027015207851e-05,"Climate change, LULUC",kg CO$_2$ eq
+FR,EV850,0.00011111712748100001,"Climate change, LULUC",kg CO$_2$ eq
+FR,ICE,5.542031875038888e-05,"Climate change, LULUC",kg CO$_2$ eq
+DE,EV360,0.000193775253579,"Climate change, LULUC",kg CO$_2$ eq
+DE,EV850,0.000251348538807,"Climate change, LULUC",kg CO$_2$ eq
+DE,ICE,5.542106319841464e-05,"Climate change, LULUC",kg CO$_2$ eq
+SE,EV360,0.0005826877778760001,"Climate change, LULUC",kg CO$_2$ eq
+SE,EV850,0.000722002162331,"Climate change, LULUC",kg CO$_2$ eq
+SE,ICE,5.542367000557156e-05,"Climate change, LULUC",kg CO$_2$ eq
+ES,EV360,0.000388774053338,"Climate change, LULUC",kg CO$_2$ eq
+ES,EV850,0.000487454480674,"Climate change, LULUC",kg CO$_2$ eq
+ES,ICE,5.543521141540566e-05,"Climate change, LULUC",kg CO$_2$ eq
+NO,EV360,8.684660793021507e-05,"Climate change, LULUC",kg CO$_2$ eq
+NO,EV850,0.000121871948803,"Climate change, LULUC",kg CO$_2$ eq
+NO,ICE,5.54240422277346e-05,"Climate change, LULUC",kg CO$_2$ eq
+AVG,EV360,0.00037553634905266057,"Climate change, LULUC",kg CO$_2$ eq
+AVG,EV850,0.000471236306090424,"Climate change, LULUC",kg CO$_2$ eq
+AVG,ICE,5.546527145214109e-05,"Climate change, LULUC",kg CO$_2$ eq
+PL,EV360,2.573853400503031e-09,Ozone depletion,kg CFC-11 eq
+PL,EV850,5.3192359380357244e-09,Ozone depletion,kg CFC-11 eq
+PL,ICE,2.935989302119602e-09,Ozone depletion,kg CFC-11 eq
+FR,EV360,2.5662740619263824e-09,Ozone depletion,kg CFC-11 eq
+FR,EV850,5.3102039738537735e-09,Ozone depletion,kg CFC-11 eq
+FR,ICE,2.9356293944864412e-09,Ozone depletion,kg CFC-11 eq
+DE,EV360,2.759621954064496e-09,Ozone depletion,kg CFC-11 eq
+DE,EV850,5.544240333692608e-09,Ozone depletion,kg CFC-11 eq
+DE,ICE,2.935773261971336e-09,Ozone depletion,kg CFC-11 eq
+SE,EV360,2.2277931582025512e-09,Ozone depletion,kg CFC-11 eq
+SE,EV850,4.900275728575086e-09,Ozone depletion,kg CFC-11 eq
+SE,ICE,2.936277037156405e-09,Ozone depletion,kg CFC-11 eq
+ES,EV360,2.7704461064004995e-09,Ozone depletion,kg CFC-11 eq
+ES,EV850,5.5573728707294666e-09,Ozone depletion,kg CFC-11 eq
+ES,ICE,2.9385074609051443e-09,Ozone depletion,kg CFC-11 eq
+NO,EV360,2.2019740585839502e-09,Ozone depletion,kg CFC-11 eq
+NO,EV850,4.8690194898902135e-09,Ozone depletion,kg CFC-11 eq
+NO,ICE,2.936348970865292e-09,Ozone depletion,kg CFC-11 eq
+AVG,EV360,3.1577040216159954e-09,Ozone depletion,kg CFC-11 eq
+AVG,EV850,6.026089504510368e-09,Ozone depletion,kg CFC-11 eq
+AVG,ICE,2.944316682018638e-09,Ozone depletion,kg CFC-11 eq
+PL,EV360,0.0005735527595020001,Photochemical ozone formation,kg NMVOC eq
+PL,EV850,0.0007348646114960001,Photochemical ozone formation,kg NMVOC eq
+PL,ICE,0.0005957587927940001,Photochemical ozone formation,kg NMVOC eq
+FR,EV360,0.00029944219635400003,Photochemical ozone formation,kg NMVOC eq
+FR,EV850,0.000403053245727,Photochemical ozone formation,kg NMVOC eq
+FR,ICE,0.0005957080199510001,Photochemical ozone formation,kg NMVOC eq
+DE,EV360,0.00035382619875500004,Photochemical ozone formation,kg NMVOC eq
+DE,EV850,0.00046889165671600003,Photochemical ozone formation,kg NMVOC eq
+DE,ICE,0.0005957283156120001,Photochemical ozone formation,kg NMVOC eq
+SE,EV360,0.000263909336308,Photochemical ozone formation,kg NMVOC eq
+SE,EV850,0.00036001822018500004,Photochemical ozone formation,kg NMVOC eq
+SE,ICE,0.0005957993841330001,Photochemical ozone formation,kg NMVOC eq
+ES,EV360,0.000375209418333,Photochemical ozone formation,kg NMVOC eq
+ES,EV850,0.000494786325419,Photochemical ozone formation,kg NMVOC eq
+ES,ICE,0.000596114034214,Photochemical ozone formation,kg NMVOC eq
+NO,EV360,0.000256778810849,Photochemical ozone formation,kg NMVOC eq
+NO,EV850,0.00035138732567900003,Photochemical ozone formation,kg NMVOC eq
+NO,ICE,0.0005958095319510001,Photochemical ozone formation,kg NMVOC eq
+AVG,EV360,0.0005186178734574858,Photochemical ozone formation,kg NMVOC eq
+AVG,EV850,0.000668371760084543,Photochemical ozone formation,kg NMVOC eq
+AVG,ICE,0.0005969335519923886,Photochemical ozone formation,kg NMVOC eq
+PL,EV360,4.054665745679637e-11,"Human toxicity, cancer effects",CTUh
+PL,EV850,5.125203056522231e-11,"Human toxicity, cancer effects",CTUh
+PL,ICE,2.536256646162484e-11,"Human toxicity, cancer effects",CTUh
+FR,EV360,2.2004756021349658e-11,"Human toxicity, cancer effects",CTUh
+FR,EV850,2.8807252806121168e-11,"Human toxicity, cancer effects",CTUh
+FR,ICE,2.5361557402554438e-11,"Human toxicity, cancer effects",CTUh
+DE,EV360,2.711235302185551e-11,"Human toxicity, cancer effects",CTUh
+DE,EV850,3.499069334067978e-11,"Human toxicity, cancer effects",CTUh
+DE,ICE,2.53619607583689e-11,"Human toxicity, cancer effects",CTUh
+SE,EV360,2.0064291556670727e-11,"Human toxicity, cancer effects",CTUh
+SE,EV850,2.645630583773856e-11,"Human toxicity, cancer effects",CTUh
+SE,ICE,2.536337317846854e-11,"Human toxicity, cancer effects",CTUh
+ES,EV360,2.5511627056268528e-11,"Human toxicity, cancer effects",CTUh
+ES,EV850,3.305294687810812e-11,"Human toxicity, cancer effects",CTUh
+ES,ICE,2.536962654304759e-11,"Human toxicity, cancer effects",CTUh
+NO,EV360,1.916663152547583e-11,"Human toxicity, cancer effects",CTUh
+NO,EV850,2.5369754687271208e-11,"Human toxicity, cancer effects",CTUh
+NO,ICE,2.5363574855249877e-11,"Human toxicity, cancer effects",CTUh
+AVG,EV360,3.1917829811222946e-11,"Human toxicity, cancer effects",CTUh
+AVG,EV850,4.080666644740576e-11,"Human toxicity, cancer effects",CTUh
+AVG,ICE,2.5385913665557497e-11,"Human toxicity, cancer effects",CTUh
+PL,EV360,3.174038693137609e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+PL,EV850,4.420750049655414e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+PL,ICE,1.1246446777948899e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+FR,EV360,1.378281551671102e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+FR,EV850,2.2469319325061387e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+FR,ICE,1.1245888203656699e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+DE,EV360,1.887380824425242e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+DE,EV850,2.863296538015198e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+DE,ICE,1.1246111484670811e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+SE,EV360,1.3193209847909338e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+SE,EV850,2.175472888458279e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+SE,ICE,1.1246893342523988e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+ES,EV360,1.420602367194442e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+ES,EV850,2.2981584846744718e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+ES,ICE,1.1250354952168179e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+NO,EV360,1.290046783211838e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+NO,EV850,2.1400360973081016e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+NO,ICE,1.1247004982809968e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+AVG,EV360,1.9267634943603126e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+AVG,EV850,2.910871800477907e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+AVG,ICE,1.1259370841608054e-11,"Human toxicity, cancer effects (inorganics)",CTUh
+PL,EV360,8.806270525420277e-12,"Human toxicity, cancer effects (organics)",CTUh
+PL,EV850,7.044530068668157e-12,"Human toxicity, cancer effects (organics)",CTUh
+PL,ICE,1.411611968367594e-11,"Human toxicity, cancer effects (organics)",CTUh
+FR,EV360,8.221940504638642e-12,"Human toxicity, cancer effects (organics)",CTUh
+FR,EV850,6.3379334810597776e-12,"Human toxicity, cancer effects (organics)",CTUh
+FR,ICE,1.411566919889774e-11,"Human toxicity, cancer effects (organics)",CTUh
+DE,EV360,8.238544777603079e-12,"Human toxicity, cancer effects (organics)",CTUh
+DE,EV850,6.357727960527796e-12,"Human toxicity, cancer effects (organics)",CTUh
+DE,ICE,1.411584927369809e-11,"Human toxicity, cancer effects (organics)",CTUh
+SE,EV360,6.8710817087613884e-12,"Human toxicity, cancer effects (organics)",CTUh
+SE,EV850,4.701576953155773e-12,"Human toxicity, cancer effects (organics)",CTUh
+SE,ICE,1.411647983594455e-11,"Human toxicity, cancer effects (organics)",CTUh
+ES,EV360,1.130560338432411e-11,"Human toxicity, cancer effects (organics)",CTUh
+ES,EV850,1.007136203136338e-11,"Human toxicity, cancer effects (organics)",CTUh
+ES,ICE,1.41192715908794e-11,"Human toxicity, cancer effects (organics)",CTUh
+NO,EV360,6.266163693357447e-12,"Human toxicity, cancer effects (organics)",CTUh
+NO,EV850,3.969393714190197e-12,"Human toxicity, cancer effects (organics)",CTUh
+NO,ICE,1.411656987243991e-11,"Human toxicity, cancer effects (organics)",CTUh
+AVG,EV360,1.265019486761981e-11,"Human toxicity, cancer effects (organics)",CTUh
+AVG,EV850,1.1697948442626687e-11,"Human toxicity, cancer effects (organics)",CTUh
+AVG,ICE,1.4126542823949436e-11,"Human toxicity, cancer effects (organics)",CTUh
+PL,EV360,2.798860870357537e-09,"Human toxicity, non-cancer effects",CTUh
+PL,EV850,3.90877114194343e-09,"Human toxicity, non-cancer effects",CTUh
+PL,ICE,1.044948489112979e-09,"Human toxicity, non-cancer effects",CTUh
+FR,EV360,1.337687760022239e-09,"Human toxicity, non-cancer effects",CTUh
+FR,EV850,2.1399781877394782e-09,"Human toxicity, non-cancer effects",CTUh
+FR,ICE,1.044916287336133e-09,"Human toxicity, non-cancer effects",CTUh
+DE,EV360,1.658150292171592e-09,"Human toxicity, non-cancer effects",CTUh
+DE,EV850,2.527956507696004e-09,"Human toxicity, non-cancer effects",CTUh
+DE,ICE,1.044929159435726e-09,"Human toxicity, non-cancer effects",CTUh
+SE,EV360,1.3070789911837412e-09,"Human toxicity, non-cancer effects",CTUh
+SE,EV850,2.102850205050841e-09,"Human toxicity, non-cancer effects",CTUh
+SE,ICE,1.0449742335379081e-09,"Human toxicity, non-cancer effects",CTUh
+ES,EV360,1.387090684756289e-09,"Human toxicity, non-cancer effects",CTUh
+ES,EV850,2.1997820362607284e-09,"Human toxicity, non-cancer effects",CTUh
+ES,ICE,1.0451737953327062e-09,"Human toxicity, non-cancer effects",CTUh
+NO,EV360,1.2717406637618022e-09,"Human toxicity, non-cancer effects",CTUh
+NO,EV850,2.060074323004688e-09,"Human toxicity, non-cancer effects",CTUh
+NO,ICE,1.0449806695755312e-09,"Human toxicity, non-cancer effects",CTUh
+AVG,EV360,1.6637789803390111e-09,"Human toxicity, non-cancer effects",CTUh
+AVG,EV850,2.5347066331815967e-09,"Human toxicity, non-cancer effects",CTUh
+AVG,ICE,1.045693561226505e-09,"Human toxicity, non-cancer effects",CTUh
+PL,EV360,2.710090792145239e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+PL,EV850,3.7752192579010525e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+PL,ICE,9.337600707962405e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+FR,EV360,1.2674134248831561e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+FR,EV850,2.028814390076261e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+FR,ICE,9.337324238704222e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+DE,EV360,1.5822567212012172e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+DE,EV850,2.409990135542056e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+DE,ICE,9.337434752433747e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+SE,EV360,1.2388775681773711e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+SE,EV850,1.9941991168409673e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+SE,ICE,9.337821737542155e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+ES,EV360,1.312465656479359e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+ES,EV850,2.0833510803251102e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+ES,ICE,9.339535081369562e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+NO,EV360,1.2041478296154732e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+NO,EV850,1.952160085016351e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+NO,ICE,9.33787699427173e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+AVG,EV360,1.5827142433052968e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+AVG,EV850,2.4104819964408453e-09,"Human toxicity, non-cancer effects (inorganics)",CTUh
+AVG,ICE,9.343997547062885e-10,"Human toxicity, non-cancer effects (inorganics)",CTUh
+PL,EV360,8.877007821229784e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+PL,EV850,1.335518840423756e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+PL,ICE,1.1118841831673901e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+FR,EV360,7.027433513908258e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+FR,EV850,1.111637976632163e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+FR,ICE,1.111838634657109e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+DE,EV360,7.589357097037495e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+DE,EV850,1.17966372153948e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+DE,ICE,1.1118568419235152e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+SE,EV360,6.820142300637005e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+SE,EV850,1.0865108820987511e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+SE,ICE,1.1119205978369291e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+ES,EV360,7.462502827693006e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+ES,EV850,1.164309559356178e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+ES,ICE,1.1122028719575062e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+NO,EV360,6.759283414632884e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+NO,EV850,1.079142379883364e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+NO,ICE,1.111929701483582e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+AVG,EV360,8.106473703371483e-11,"Human toxicity, non-cancer effects (organics)",CTUh
+AVG,EV850,1.2422463674075133e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+AVG,ICE,1.1129380652021655e-10,"Human toxicity, non-cancer effects (organics)",CTUh
+PL,EV360,7.3443897044597794e-09,Particulate matter,DALY
+PL,EV850,9.714087971069388e-09,Particulate matter,DALY
+PL,ICE,6.632071144694962e-09,Particulate matter,DALY
+FR,EV360,6.5827332826414265e-09,Particulate matter,DALY
+FR,EV850,8.792276528298837e-09,Particulate matter,DALY
+FR,ICE,6.6318365300683075e-09,Particulate matter,DALY
+DE,EV360,6.554154979600723e-09,Particulate matter,DALY
+DE,EV850,8.757587656166166e-09,Particulate matter,DALY
+DE,ICE,6.631930313837353e-09,Particulate matter,DALY
+SE,EV360,6.286990757292886e-09,Particulate matter,DALY
+SE,EV850,8.43393867958692e-09,Particulate matter,DALY
+SE,ICE,6.632258712906756e-09,Particulate matter,DALY
+ES,EV360,6.6486799563393826e-09,Particulate matter,DALY
+ES,EV850,8.872064495763178e-09,Particulate matter,DALY
+ES,ICE,6.633712670902221e-09,Particulate matter,DALY
+NO,EV360,6.044525436236314e-09,Particulate matter,DALY
+NO,EV850,8.140465521194877e-09,Particulate matter,DALY
+NO,ICE,6.632305604481091e-09,Particulate matter,DALY
+AVG,EV360,8.576341419035078e-09,Particulate matter,DALY
+AVG,EV850,1.120543708062573e-08,Particulate matter,DALY
+AVG,ICE,6.637499559523485e-09,Particulate matter,DALY
+PL,EV360,0.004929994887701,Ionising radiation,kBq U235 eq
+PL,EV850,0.007201995365337,Ionising radiation,kBq U235 eq
+PL,ICE,0.00199865389634,Ionising radiation,kBq U235 eq
+FR,EV360,0.07148006086672401,Ionising radiation,kBq U235 eq
+FR,EV850,0.08778550079974201,Ionising radiation,kBq U235 eq
+FR,ICE,0.001998577110587,Ionising radiation,kBq U235 eq
+DE,EV360,0.011480785518134001,Ionising radiation,kBq U235 eq
+DE,EV850,0.015133738849238002,Ionising radiation,kBq U235 eq
+DE,ICE,0.0019986078037410003,Ionising radiation,kBq U235 eq
+SE,EV360,0.05130384927515701,Ionising radiation,kBq U235 eq
+SE,EV850,0.06332879984829,Ionising radiation,kBq U235 eq
+SE,ICE,0.001998715283056,Ionising radiation,kBq U235 eq
+ES,EV360,0.035276769962964,Ionising radiation,kBq U235 eq
+ES,EV850,0.043945783863280005,Ionising radiation,kBq U235 eq
+ES,ICE,0.001999191133652,Ionising radiation,kBq U235 eq
+NO,EV360,0.005418016237980001,Ionising radiation,kBq U235 eq
+NO,EV850,0.007791898038234,Ionising radiation,kBq U235 eq
+NO,ICE,0.0019987306301030004,Ionising radiation,kBq U235 eq
+AVG,EV360,0.011760264675101792,Ionising radiation,kBq U235 eq
+AVG,EV850,0.015469151617526461,Ionising radiation,kBq U235 eq
+AVG,ICE,0.002000430501653726,Ionising radiation,kBq U235 eq
+PL,EV360,0.00129730207549,Acidification,mol H$^+$ eq
+PL,EV850,0.0017002323726250002,Acidification,mol H$^+$ eq
+PL,ICE,0.00043844902970000004,Acidification,mol H$^+$ eq
+FR,EV360,0.000350444917688,Acidification,mol H$^+$ eq
+FR,EV850,0.000554025453551,Acidification,mol H$^+$ eq
+FR,ICE,0.00043841731642900005,Acidification,mol H$^+$ eq
+DE,EV360,0.00044764712808500004,Acidification,mol H$^+$ eq
+DE,EV850,0.00067170358498,Acidification,mol H$^+$ eq
+DE,ICE,0.000438429993319,Acidification,mol H$^+$ eq
+SE,EV360,0.000306596977484,Acidification,mol H$^+$ eq
+SE,EV850,0.000500917727576,Acidification,mol H$^+$ eq
+SE,ICE,0.000438474383534,Acidification,mol H$^+$ eq
+ES,EV360,0.00043879230553100005,Acidification,mol H$^+$ eq
+ES,EV850,0.000660989025729,Acidification,mol H$^+$ eq
+ES,ICE,0.000438670917503,Acidification,mol H$^+$ eq
+NO,EV360,0.00029794047135,Acidification,mol H$^+$ eq
+NO,EV850,0.000490439519823,Acidification,mol H$^+$ eq
+NO,ICE,0.000438480721967,Acidification,mol H$^+$ eq
+AVG,EV360,0.0007657050019623944,Acidification,mol H$^+$ eq
+AVG,EV850,0.0010567221153861145,Acidification,mol H$^+$ eq
+AVG,ICE,0.0004391827975284972,Acidification,mol H$^+$ eq
+PL,EV360,0.001724455680019,"Eutrophication, terrestrial",mol N eq
+PL,EV850,0.002247879916788,"Eutrophication, terrestrial",mol N eq
+PL,ICE,0.0010652516652650001,"Eutrophication, terrestrial",mol N eq
+FR,EV360,0.000752914313187,"Eutrophication, terrestrial",mol N eq
+FR,EV850,0.001071818578777,"Eutrophication, terrestrial",mol N eq
+FR,ICE,0.001065193113863,"Eutrophication, terrestrial",mol N eq
+DE,EV360,0.000986615547829,"Eutrophication, terrestrial",mol N eq
+DE,EV850,0.00135475049137,"Eutrophication, terrestrial",mol N eq
+DE,ICE,0.001065216518915,"Eutrophication, terrestrial",mol N eq
+SE,EV360,0.0006680336202870001,"Eutrophication, terrestrial",mol N eq
+SE,EV850,0.0009689990114840001,"Eutrophication, terrestrial",mol N eq
+SE,ICE,0.001065298475508,"Eutrophication, terrestrial",mol N eq
+ES,EV360,0.0009543251270420001,"Eutrophication, terrestrial",mol N eq
+ES,EV850,0.001315669679907,"Eutrophication, terrestrial",mol N eq
+ES,ICE,0.0010656613312280002,"Eutrophication, terrestrial",mol N eq
+NO,EV360,0.0006305786933980001,"Eutrophication, terrestrial",mol N eq
+NO,EV850,0.0009236641191460001,"Eutrophication, terrestrial",mol N eq
+NO,ICE,0.0010653101779730001,"Eutrophication, terrestrial",mol N eq
+AVG,EV360,0.0013683076881245027,"Eutrophication, terrestrial",mol N eq
+AVG,EV850,0.001816770449894069,"Eutrophication, terrestrial",mol N eq
+AVG,ICE,0.0010666064026150289,"Eutrophication, terrestrial",mol N eq
+PL,EV360,0.00018438762082700002,"Eutrophication, freshwater",kg P eq
+PL,EV850,0.000230202059286,"Eutrophication, freshwater",kg P eq
+PL,ICE,1.9626274315476074e-05,"Eutrophication, freshwater",kg P eq
+FR,EV360,2.1894069788102042e-05,"Eutrophication, freshwater",kg P eq
+FR,EV850,3.3495415585009314e-05,"Eutrophication, freshwater",kg P eq
+FR,ICE,1.962496651226026e-05,"Eutrophication, freshwater",kg P eq
+DE,EV360,0.00013377135461100002,"Eutrophication, freshwater",kg P eq
+DE,EV850,0.000168948984752,"Eutrophication, freshwater",kg P eq
+DE,ICE,1.9625489286099713e-05,"Eutrophication, freshwater",kg P eq
+SE,EV360,1.798917574661522e-05,"Eutrophication, freshwater",kg P eq
+SE,EV850,2.8766311861905124e-05,"Eutrophication, freshwater",kg P eq
+SE,ICE,1.9627319865457082e-05,"Eutrophication, freshwater",kg P eq
+ES,EV360,2.2437655281879535e-05,"Eutrophication, freshwater",kg P eq
+ES,EV850,3.415314144850765e-05,"Eutrophication, freshwater",kg P eq
+ES,ICE,1.963542460479861e-05,"Eutrophication, freshwater",kg P eq
+NO,EV360,1.9171780475671982e-05,"Eutrophication, freshwater",kg P eq
+NO,EV850,3.0197486895721264e-05,"Eutrophication, freshwater",kg P eq
+NO,ICE,1.9627581252306693e-05,"Eutrophication, freshwater",kg P eq
+AVG,EV360,6.0758497236469816e-05,"Eutrophication, freshwater",kg P eq
+AVG,EV850,8.054384683317143e-05,"Eutrophication, freshwater",kg P eq
+AVG,ICE,1.965653369748581e-05,"Eutrophication, freshwater",kg P eq
+PL,EV360,0.000193720161507,"Eutrophication, marine",kg N eq
+PL,EV850,0.000249440622648,"Eutrophication, marine",kg N eq
+PL,ICE,9.965218741581914e-05,"Eutrophication, marine",kg N eq
+FR,EV360,7.765723189034192e-05,"Eutrophication, marine",kg N eq
+FR,EV850,0.00010894522788600001,"Eutrophication, marine",kg N eq
+FR,ICE,9.964652540432691e-05,"Eutrophication, marine",kg N eq
+DE,EV360,0.000116288684567,"Eutrophication, marine",kg N eq
+DE,EV850,0.00015571551775500002,"Eutrophication, marine",kg N eq
+DE,ICE,9.964878870735253e-05,"Eutrophication, marine",kg N eq
+SE,EV360,6.594751327778388e-05,"Eutrophication, marine",kg N eq
+SE,EV850,9.476228165987764e-05,"Eutrophication, marine",kg N eq
+SE,ICE,9.965671402797521e-05,"Eutrophication, marine",kg N eq
+ES,EV360,9.323021193309644e-05,"Eutrophication, marine",kg N eq
+ES,EV850,0.00012779911467700002,"Eutrophication, marine",kg N eq
+ES,ICE,9.969180272510876e-05,"Eutrophication, marine",kg N eq
+NO,EV360,6.203080805579578e-05,"Eutrophication, marine",kg N eq
+NO,EV850,9.002157689090764e-05,"Eutrophication, marine",kg N eq
+NO,ICE,9.965784567643079e-05,"Eutrophication, marine",kg N eq
+AVG,EV360,0.00013786455597563743,"Eutrophication, marine",kg N eq
+AVG,EV850,0.0001818270542339641,"Eutrophication, marine",kg N eq
+AVG,ICE,9.978319254233963e-05,"Eutrophication, marine",kg N eq
+PL,EV360,0.805929765879516,Freshwater ecotoxicity,CTUe
+PL,EV850,1.113496793139594,Freshwater ecotoxicity,CTUe
+PL,ICE,0.530297624290845,Freshwater ecotoxicity,CTUe
+FR,EV360,0.413163063947912,Freshwater ecotoxicity,CTUe
+FR,EV850,0.6380399631312731,Freshwater ecotoxicity,CTUe
+FR,ICE,0.5302552117749161,Freshwater ecotoxicity,CTUe
+DE,EV360,0.5990411468401441,Freshwater ecotoxicity,CTUe
+DE,EV850,0.8630854378928711,Freshwater ecotoxicity,CTUe
+DE,ICE,0.530272165521404,Freshwater ecotoxicity,CTUe
+SE,EV360,0.39533063009401104,Freshwater ecotoxicity,CTUe
+SE,EV850,0.6164372030323251,Freshwater ecotoxicity,CTUe
+SE,ICE,0.5303315318342701,Freshwater ecotoxicity,CTUe
+ES,EV360,0.43344828566602905,Freshwater ecotoxicity,CTUe
+ES,EV850,0.662597934530998,Freshwater ecotoxicity,CTUe
+ES,ICE,0.5305943712789181,Freshwater ecotoxicity,CTUe
+NO,EV360,0.391826324653861,Freshwater ecotoxicity,CTUe
+NO,EV850,0.6121949475482831,Freshwater ecotoxicity,CTUe
+NO,ICE,0.530340008697899,Freshwater ecotoxicity,CTUe
+AVG,EV360,0.5433685807691875,Freshwater ecotoxicity,CTUe
+AVG,EV850,0.7956541380714071,Freshwater ecotoxicity,CTUe
+AVG,ICE,0.5312789463567713,Freshwater ecotoxicity,CTUe
+PL,EV360,0.789770053418674,Freshwater ecotoxicity (inorganics),CTUe
+PL,EV850,1.092649394754761,Freshwater ecotoxicity (inorganics),CTUe
+PL,ICE,0.49936196416913803,Freshwater ecotoxicity (inorganics),CTUe
+FR,EV360,0.39697769399202504,Freshwater ecotoxicity (inorganics),CTUe
+FR,EV850,0.617161137438276,Freshwater ecotoxicity (inorganics),CTUe
+FR,ICE,0.49932242665499804,Freshwater ecotoxicity (inorganics),CTUe
+DE,EV360,0.582888591187663,Freshwater ecotoxicity (inorganics),CTUe
+DE,EV850,0.8422464891032491,Freshwater ecotoxicity (inorganics),CTUe
+DE,ICE,0.49933823116406106,Freshwater ecotoxicity (inorganics),CTUe
+SE,EV360,0.380014725413692,Freshwater ecotoxicity (inorganics),CTUe
+SE,EV850,0.5966113700869771,Freshwater ecotoxicity (inorganics),CTUe
+SE,ICE,0.49939357323689304,Freshwater ecotoxicity (inorganics),CTUe
+ES,EV360,0.41511102897126706,Freshwater ecotoxicity (inorganics),CTUe
+ES,EV850,0.639113747486976,Freshwater ecotoxicity (inorganics),CTUe
+ES,ICE,0.499638595686666,Freshwater ecotoxicity (inorganics),CTUe
+NO,EV360,0.37663720864514305,Freshwater ecotoxicity (inorganics),CTUe
+NO,EV850,0.59252258364046,Freshwater ecotoxicity (inorganics),CTUe
+NO,ICE,0.49940147548223907,Freshwater ecotoxicity (inorganics),CTUe
+AVG,EV360,0.5208667063614355,Freshwater ecotoxicity (inorganics),CTUe
+AVG,EV850,0.7671289507045405,Freshwater ecotoxicity (inorganics),CTUe
+AVG,ICE,0.5002767657421822,Freshwater ecotoxicity (inorganics),CTUe
+PL,EV360,0.016159712460842,Freshwater ecotoxicity (organics),CTUe
+PL,EV850,0.020847398384832003,Freshwater ecotoxicity (organics),CTUe
+PL,ICE,0.030935660121707002,Freshwater ecotoxicity (organics),CTUe
+FR,EV360,0.016185369955886,Freshwater ecotoxicity (organics),CTUe
+FR,EV850,0.020878825692996,Freshwater ecotoxicity (organics),CTUe
+FR,ICE,0.030932785119917,Freshwater ecotoxicity (organics),CTUe
+DE,EV360,0.016152555652481002,Freshwater ecotoxicity (organics),CTUe
+DE,EV850,0.020838948789621,Freshwater ecotoxicity (organics),CTUe
+DE,ICE,0.030933934357342003,Freshwater ecotoxicity (organics),CTUe
+SE,EV360,0.015315904680319,Freshwater ecotoxicity (organics),CTUe
+SE,EV850,0.019825832945348003,Freshwater ecotoxicity (organics),CTUe
+SE,ICE,0.030937958597377004,Freshwater ecotoxicity (organics),CTUe
+ES,EV360,0.018337256694761002,Freshwater ecotoxicity (organics),CTUe
+ES,EV850,0.023484187044021002,Freshwater ecotoxicity (organics),CTUe
+ES,ICE,0.030955775592251003,Freshwater ecotoxicity (organics),CTUe
+NO,EV360,0.015189116008718001,Freshwater ecotoxicity (organics),CTUe
+NO,EV850,0.019672363907823003,Freshwater ecotoxicity (organics),CTUe
+NO,ICE,0.03093853321566,Freshwater ecotoxicity (organics),CTUe
+AVG,EV360,0.022501874407751348,Freshwater ecotoxicity (organics),CTUe
+AVG,EV850,0.028525187366865837,Freshwater ecotoxicity (organics),CTUe
+AVG,ICE,0.031002180614588804,Freshwater ecotoxicity (organics),CTUe
+PL,EV360,1.535061960203129,Land use,Pt
+PL,EV850,1.774107828258109,Land use,Pt
+PL,ICE,1.31041468548128,Land use,Pt
+FR,EV360,1.320645843839291,Land use,Pt
+FR,EV850,1.514566874142313,Land use,Pt
+FR,ICE,1.310392617044161,Land use,Pt
+DE,EV360,1.408253061490574,Land use,Pt
+DE,EV850,1.62062718114794,Land use,Pt
+DE,ICE,1.310401431597876,Land use,Pt
+SE,EV360,1.414845887724313,Land use,Pt
+SE,EV850,1.6285388065564361,Land use,Pt
+SE,ICE,1.310432363464809,Land use,Pt
+ES,EV360,1.3799749949220281,Land use,Pt
+ES,EV850,1.586395244474309,Land use,Pt
+ES,ICE,1.310569224708531,Land use,Pt
+NO,EV360,1.274082416835985,Land use,Pt
+NO,EV850,1.4581675926018711,Land use,Pt
+NO,ICE,1.310436782744032,Land use,Pt
+AVG,EV360,1.3863475177334617,Land use,Pt
+AVG,EV850,1.5940932783688517,Land use,Pt
+AVG,ICE,1.3109257112234884,Land use,Pt
+PL,EV360,2.174641473104649,"Resource use, fossils",MJ
+PL,EV850,2.768165001999713,"Resource use, fossils",MJ
+PL,ICE,2.573642974254048,"Resource use, fossils",MJ
+FR,EV360,2.233774782041328,"Resource use, fossils",MJ
+FR,EV850,2.8402349409805643,"Resource use, fossils",MJ
+FR,ICE,2.5733245390414092,"Resource use, fossils",MJ
+DE,EV360,1.61031240079166,"Resource use, fossils",MJ
+DE,EV850,2.08518959941989,"Resource use, fossils",MJ
+DE,ICE,2.573451828570347,"Resource use, fossils",MJ
+SE,EV360,1.281397386884401,"Resource use, fossils",MJ
+SE,EV850,1.686679997000627,"Resource use, fossils",MJ
+SE,ICE,2.57389755334648,"Resource use, fossils",MJ
+ES,EV360,1.6942485475642222,"Resource use, fossils",MJ
+ES,EV850,2.186857750056799,"Resource use, fossils",MJ
+ES,ICE,2.5758709637013633,"Resource use, fossils",MJ
+NO,EV360,0.6863280914168951,"Resource use, fossils",MJ
+NO,EV850,0.9664487692649351,"Resource use, fossils",MJ
+NO,ICE,2.573961198086472,"Resource use, fossils",MJ
+AVG,EV360,1.8065146246809296,"Resource use, fossils",MJ
+AVG,EV850,2.322546079862242,"Resource use, fossils",MJ
+AVG,ICE,2.58101078386136,"Resource use, fossils",MJ
+PL,EV360,1.983435747976265e-06,"Resource use, minerals and metals",kg Sb eq
+PL,EV850,3.776673106508037e-06,"Resource use, minerals and metals",kg Sb eq
+PL,ICE,9.261321612232446e-07,"Resource use, minerals and metals",kg Sb eq
+FR,EV360,1.9821093896090253e-06,"Resource use, minerals and metals",kg Sb eq
+FR,EV850,3.7750988419799028e-06,"Resource use, minerals and metals",kg Sb eq
+FR,ICE,9.261258306618863e-07,"Resource use, minerals and metals",kg Sb eq
+DE,EV360,2.0055063163783647e-06,"Resource use, minerals and metals",kg Sb eq
+DE,EV850,3.80341381763826e-06,"Resource use, minerals and metals",kg Sb eq
+DE,ICE,9.261283611378e-07,"Resource use, minerals and metals",kg Sb eq
+SE,EV360,1.9698435870123553e-06,"Resource use, minerals and metals",kg Sb eq
+SE,EV850,3.760197055233761e-06,"Resource use, minerals and metals",kg Sb eq
+SE,ICE,9.261372224929259e-07,"Resource use, minerals and metals",kg Sb eq
+ES,EV360,1.993815895242712e-06,"Resource use, minerals and metals",kg Sb eq
+ES,EV850,3.789264422826629e-06,"Resource use, minerals and metals",kg Sb eq
+ES,ICE,9.261764551568994e-07,"Resource use, minerals and metals",kg Sb eq
+NO,EV360,1.959817291341458e-06,"Resource use, minerals and metals",kg Sb eq
+NO,EV850,3.74805714345195e-06,"Resource use, minerals and metals",kg Sb eq
+NO,ICE,9.261384877489805e-07,"Resource use, minerals and metals",kg Sb eq
+AVG,EV360,1.9891266800150665e-06,"Resource use, minerals and metals",kg Sb eq
+AVG,EV850,3.783563243233546e-06,"Resource use, minerals and metals",kg Sb eq
+AVG,ICE,9.26278637951978e-07,"Resource use, minerals and metals",kg Sb eq
+PL,EV360,0.05939863910997201,Water use,m$^3$ depr
+PL,EV850,0.09102948389372001,Water use,m$^3$ depr
+PL,ICE,0.012689202837152,Water use,m$^3$ depr
+FR,EV360,0.041579843097934006,Water use,m$^3$ depr
+FR,EV850,0.06946450485203401,Water use,m$^3$ depr
+FR,ICE,0.012688663037011001,Water use,m$^3$ depr
+DE,EV360,0.036552611069695005,Water use,m$^3$ depr
+DE,EV850,0.06337552911354001,Water use,m$^3$ depr
+DE,ICE,0.012688878814211001,Water use,m$^3$ depr
+SE,EV360,0.051104774385208,Water use,m$^3$ depr
+SE,EV850,0.080982455932919,Water use,m$^3$ depr
+SE,ICE,0.012689634392917001,Water use,m$^3$ depr
+ES,EV360,0.037374577887819005,Water use,m$^3$ depr
+ES,EV850,0.064371316636348,Water use,m$^3$ depr
+ES,ICE,0.012692979651670001,Water use,m$^3$ depr
+NO,EV360,0.18781403112650602,Water use,m$^3$ depr
+NO,EV850,0.246435248979767,Water use,m$^3$ depr
+NO,ICE,0.012689742280874002,Water use,m$^3$ depr
+AVG,EV360,0.0512599022643554,Water use,m$^3$ depr
+AVG,EV850,0.08117111169937277,Water use,m$^3$ depr
+AVG,ICE,0.01270169250423941,Water use,m$^3$ depr
